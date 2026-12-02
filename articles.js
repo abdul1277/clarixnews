@@ -1,4 +1,84 @@
 const ARTICLES = [
+
+    {
+    id: "pakistan-russia-summit-2026-16-agreements-energy-trade-connectivity",
+    title: "The Moscow Breakthrough: Pakistan's 16-Agreement Summit With Russia, Explained",
+    subtitle: "From energy security to the International North-South Transport Corridor — what PM Shehbaz Sharif and President Putin actually agreed in four days, and why it reshapes Pakistan's strategic options.",
+    category: "Pakistan",
+    catClass: "pakistan",
+    author: "ClarixNews Pakistan Desk",
+    authorRole: "Foreign Policy & Energy Analysis",
+    authorInitials: "CN",
+    date: "December 3, 2026",
+    readTime: "11 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1400&q=85&fit=crop",
+    tags: ["Pakistan Russia Relations", "PM Shehbaz Sharif Moscow", "INSTC Corridor", "Russia Pakistan Stream Pipeline", "Bilateral Trade Agreements"],
+    content: `
+      <p>Prime Minister Shehbaz Sharif's four-day visit to Moscow (November 30–December 3, 2026) ended with the exchange of 16 agreements and memoranda of understanding — the largest single-visit haul in Pakistan-Russia relations since the 1960s.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">At a Glance</div>
+        <div class="verdict-item"><span class="verdict-badge">Scope</span><span>16 agreements across energy, trade, connectivity, education, space, and tax cooperation.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Signature deal</span><span>The Pakistan Stream Gas Pipeline (Karachi–Kasur), long delayed, moves toward construction.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Strategic layer</span><span>Pakistan's accession framework to the International North–South Transport Corridor (INSTC) advanced — linking Karachi to St Petersburg via Iran and the Caspian.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Trade target</span><span>Bilateral trade of ~$1 billion to be scaled several-fold under a new economic cooperation programme.</span></div>
+      </div>
+
+      <h2>1. Why This Visit Happened Now</h2>
+      <p>Three pressures converged. First, Pakistan's energy-import bill is structurally unsustainable; Russia, isolated from European markets, needs new long-term buyers. Second, the International North–South Transport Corridor — Russia's answer to Suez dependence — needs Pakistan's ports to be complete. Third, both governments face domestic narratives that require visible foreign-policy wins before election cycles.</p>
+
+      <h2>2. The Sixteen Agreements — By Category</h2>
+      <table class="compare-table"><thead><tr><th>Domain</th><th>Key instruments</th><th>What they change</th></tr></thead><tbody>
+      <tr><td>Energy</td><td>Pakistan Stream Gas Pipeline implementation framework; LNG cooperation; petroleum-product supply agreements</td><td>Moves the 1,122 km Karachi–Kasur pipeline from MOU to construction track; secures term LNG volumes</td></tr>
+      <tr><td>Trade</td><td>Economic cooperation programme; tariff-mapping working group; phytosanitary protocols for rice and mangoes</td><td>Removes non-tariff barriers; opens Russian retail to Pakistani Basmati</td></tr>
+      <tr><td>Connectivity</td><td>INSTC accession framework; port cooperation (Karachi/Gwadar with Caspian terminals)</td><td>Integrates Pakistan into the Russia–Iran–India–Central Asia corridor</td></tr>
+      <tr><td>Finance & Tax</td><td>FBR–Russian Federal Tax Service MoU; interbank settlement working group</td><td>Reduces double-taxation friction; pilots rupee–ruble trade settlements</td></tr>
+      <tr><td>Education & Research</td><td>University partnerships; Russian-language programmes; space-science collaboration</td><td>Scholarship pipelines; joint satellite data sharing</td></tr>
+      <tr><td>Security & Defence</td><td>Counter-terrorism training; defence-technology dialogue</td><td>Continues the track that delivered Mi-35 helicopters and training cooperation</td></tr>
+      </tbody></table>
+
+      <h2>3. Pakistan Stream Gas Pipeline — The Headline Deal</h2>
+      <p>First conceived in 2015 and repeatedly delayed by sanctions concerns and pricing disputes, the Pakistan Stream Gas Pipeline (PSGP) will carry regasified LNG from a Karachi terminal to Punjab's demand centres. The Moscow agreements resolve the remaining implementation questions: tariff methodology, sovereign-guarantee structure, and a construction timeline.</p>
+      <p>For Pakistan, the pipeline is a supply-security instrument: it diversifies away from furnace-oil-fired generation and reduces circular-debt pressure in the gas sector. For Russia, it is a template for infrastructure-backed energy exports into markets Western sanctions do not reach.</p>
+
+      <h2>4. The INSTC Layer — Why Connectivity Trumps Trade</h2>
+      <p>The International North–South Transport Corridor is a 7,200-km multimodal network linking India and Iran through Russia via ship, rail and road. Pakistan's accession — negotiated in parallel with this visit — converts Gwadar and Karachi from endpoints into nodes.</p>
+      <p>The arithmetic is compelling: cargo from Mumbai to Moscow via Suez takes roughly 40 days and 15,000 km; via INSTC, the same cargo moves in 20–25 days and 7,200 km. Pakistan's ports become the shortest sea link to Central Asia.</p>
+
+      <h2>5. What the PM Called a "Brand Ambassador" Role</h2>
+      <p>Prime Minister Sharif publicly described himself as a "brand ambassador for Russian equipment in Pakistan" — a framing that signals intent to source Russian machinery, railway stock and power equipment under concessional terms. Whether that converts into procurement depends on three downstream tests:</p>
+      <ul>
+        <li><strong>Financing:</strong> Russian export-credit terms versus Chinese CPEC alternatives</li>
+        <li><strong>Standards:</strong> interoperability with existing Pakistani infrastructure</li>
+        <li><strong>Politics:</strong> Western secondary-sanctions exposure for Pakistani banks and contractors</li>
+      </ul>
+
+      <h2>6. The Geopolitical Calculus</h2>
+      <p>For Pakistan, closer Russia ties hedge three vulnerabilities: over-reliance on Gulf energy, dependence on Chinese infrastructure finance, and limited export diversification. For Russia, Pakistan is a new energy customer, a INSTC connector, and a proof point that its "pivot to Asia" extends beyond China and India.</p>
+      <p>The visit's quiet signal was the absence of public friction on Afghanistan. Where earlier summits featured visible disagreement on Kabul, this one aligned both capitals on a "Pakistan-led, regionally-supported" stabilisation track — a phrase that appears in the joint communiqué.</p>
+
+      <h2>7. What to Watch Next</h2>
+      <ul>
+        <li><strong>PSGP groundbreaking date:</strong> announced within 90 days would confirm momentum; delay beyond mid-2027 would signal sanctions friction.</li>
+        <li><strong>INSTC working-group outcomes:</strong> first container-trial shipment from Karachi to Astrakhan.</li>
+        <li><strong>Trade data:</strong> monthly bilateral-trade figures for Q1 2027 will reveal whether MoUs converted into shipments.</li>
+      </ul>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>Sixteen agreements are a diplomatic achievement; implementation is a governance test. Pakistan's record on converting summits into projects is mixed. The difference this time is structural: Russia needs Pakistan's geography and ports as much as Pakistan needs Russia's energy and connectivity. Mutual necessity, not goodwill, is what makes agreements stick.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.pmo.gov.pk/news_details.php?news_id=1363" target="_blank" rel="noopener">Prime Minister's Office — Shehbaz Sharif meets President Putin in Moscow (Dec 1, 2026)</a></li>
+        <li><a href="https://tribune.com.pk/story/2643422/russia-trip-seals-bonanza-of-deals" target="_blank" rel="noopener">The Express Tribune — Russia trip seals bonanza of deals</a></li>
+        <li><a href="https://timesofindia.indiatimes.com/world/pakistan/shehbaz-sharif-meets-putin-in-moscow-calls-himself-brand-ambassador-for-russian-equipment/articleshow/136364737.cms" target="_blank" rel="noopener">Times of India — PM calls himself 'brand ambassador' for Russian equipment</a></li>
+        <li><a href="https://pakistanmatters.pk/en/pakistan/pakistan-russia-sign-multiple-agreements-what-did-pm-shehbaz-sharif-and-26725" target="_blank" rel="noopener">Pakistan Matters — Multiple agreements signed</a></li>
+        <li><a href="https://www.aa.com.tr/en/eurasia/russian-president-pakistani-premier-hold-talks-in-moscow-to-deepen-bilateral-ties/4144316" target="_blank" rel="noopener">Anadolu Agency — Talks in Moscow to deepen bilateral ties</a></li>
+      </ul>
+    `
+  },
+  
   {
     "id": "pakistan-saudi-turkiye-makkah-defence-alliance-islamabad-meeting-2026",
     "title": "Pakistan Hosts Saudi Arabia and Türkiye for Second Makkah Defence Alliance Meeting: What Was Agreed?",
