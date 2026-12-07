@@ -1092,3 +1092,31 @@ main, section, article, aside, header, footer, nav,
   .item { align-items:flex-start; }
   .thumb { width:58px; height:48px; }
 }
+
+
+/* ── OFFICIAL X PROFILE LINK IN THE MAIN NAV ── */
+.nav-social-link {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--text-1);
+  background: var(--bg-2);
+  font: 700 20px/1 Arial, sans-serif;
+  text-decoration: none;
+  transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease;
+  flex: 0 0 auto;
+}
+.nav-social-link:hover {
+  color: #fff;
+  background: #000;
+  border-color: #555;
+  transform: translateY(-2px);
+}
+.nav-social-link:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
