@@ -233,9 +233,35 @@ function copyLink() {
   });
 }
 
+// ── OFFICIAL X PROFILE LINK ──
+function initSocialProfileLink() {
+  const navRight = document.querySelector('.nav-right');
+  if (navRight && !navRight.querySelector('.nav-social-link')) {
+    const link = document.createElement('a');
+    link.className = 'nav-social-link';
+    link.href = 'https://x.com/Clarixnews';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.setAttribute('aria-label', 'Follow ClarixNews on X');
+    link.setAttribute('title', 'Follow ClarixNews on X');
+    link.textContent = '𝕏';
+    const searchButton = navRight.querySelector('#searchBtn');
+    navRight.insertBefore(link, searchButton || null);
+  }
+
+  document.querySelectorAll('.footer-social a[aria-label="X"], .footer-social a[aria-label="ClarixNews on X"]').forEach(link => {
+    link.href = 'https://x.com/Clarixnews';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.setAttribute('aria-label', 'ClarixNews on X');
+    link.setAttribute('title', 'Follow ClarixNews on X');
+  });
+}
+
 // ── INIT ALL ──
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  initSocialProfileLink();
   setDate();
   initMobileNav();
   initScrollTop();
