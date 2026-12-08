@@ -1,6 +1,379 @@
 const ARTICLES = [
 
     {
+    id: "us-government-shutdown-december-12-deadline-2026",
+    title: "Congress Races to Avert Christmas Shutdown: 29% Odds of Government Closure by December 12",
+    subtitle: "US lawmakers are scrambling to pass a continuing resolution before the December 11 funding deadline, but competing Republican spending plans and Trump threats complicate negotiations. Prediction markets give a 29% chance of shutdown.",
+    category: "World",
+    catClass: "world",
+    author: "ClarixNews World Desk",
+    authorRole: "US Politics & Fiscal Policy",
+    authorInitials: "CN",
+    date: "December 9, 2026",
+    readTime: "7 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1400&q=85&fit=crop",
+    tags: ["Government Shutdown", "Congress", "Continuing Resolution", "US Budget", "Trump Administration"],
+    content: `
+      <p>US lawmakers are racing to avert a Christmas government shutdown, with the current federal funding agreement expiring on Friday, December 11, 2026. If Congress fails to renew funding, parts of the government could shut down as early as Saturday, December 12.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">The Deadline</div>
+        <div class="verdict-item"><span class="verdict-badge">Expiration</span><span>Current funding expires December 11 at midnight.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Shutdown odds</span><span>Prediction markets: ~29% chance of shutdown; ~71% chance of avoiding it.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Sticking points</span><span>Iran war funding, competing Republican spending plans, and Trump threats.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Next vote</span><span>Senate vote expected December 10-11 on continuing resolution.</span></div>
+      </div>
+
+      <h2>What's at Stake</h2>
+      <p>A government shutdown would affect:</p>
+      <ul>
+        <li>Federal employee pay and furloughs</li>
+        <li>National parks and museums</li>
+        <li>Passport and visa processing</li>
+        <li>Small business loan approvals</li>
+        <li>Federal contractor payments</li>
+      </ul>
+
+      <h2>The Continuing Resolution (CR)</h2>
+      <p>Congress relies on continuing resolutions to delay potential shutdowns when annual appropriations bills are not passed by the October 1 start of a new fiscal year. The current CR:</p>
+      <ul>
+        <li>Maintains funding at previous year's levels</li>
+        <li>Expires December 11</li>
+        <li>Requires simple majority in both House and Senate</li>
+      </ul>
+
+      <h2>The Political Dynamics</h2>
+      <p>Negotiations are complicated by:</p>
+      <ol>
+        <li><strong>Iran war funding:</strong> Some Republicans want to tie shutdown avoidance to increased defense spending for Iran operations.</li>
+        <li><strong>Competing GOP plans:</strong> House and Senate Republicans have different spending priorities.</li>
+        <li><strong>Trump threats:</strong> President Trump has threatened to veto certain spending levels, creating uncertainty.</li>
+      </ol>
+
+      <h2>Prediction Markets Weigh In</h2>
+      <p>As of December 8:</p>
+      <ul>
+        <li>Polymarket: ~31% chance of shutdown by December 12</li>
+        <li>Kalshi: ~29% chance of shutdown</li>
+        <li>Consensus: Shutdown is possible but not the most likely outcome</li>
+      </ul>
+
+      <h2>What Happens in a Shutdown?</h2>
+      <p>"Essential" employees (law enforcement, military, air traffic control) continue working without pay until funding is restored. "Non-essential" employees are furloughed. The economic impact grows with each day of closure.</p>
+
+      <h2>The Christmas Factor</h2>
+      <p>A shutdown beginning December 12 would:</p>
+      <ul>
+        <li>Disrupt holiday travel (TSA staffing)</li>
+        <li>Delay tax refund processing (IRS)</li>
+        <li>Cancel federal employee holiday bonuses</li>
+        <li>Create political pressure to resolve quickly</li>
+      </ul>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>The 29% shutdown probability reflects genuine uncertainty — this isn't political theater, it's a real risk. The combination of Iran war costs, Republican infighting, and Trump's unpredictable veto threats makes this one of the most uncertain budget deadlines in recent memory. Expect a resolution — but expect it to come down to the wire.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.afp.com/en/us-lawmakers-race-avert-shutdown-under-cloud-trump-threats" target="_blank" rel="noopener">AFP — US lawmakers race to avert shutdown</a></li>
+        <li><a href="https://www.delawareonline.com/story/news/2026/12/08/government-shutdown-2026-odds-chances-december-11-deadline-shut-down-polymarket-kalshi-probability/93143046007/" target="_blank" rel="noopener">Delaware Online — Government shutdown odds</a></li>
+        <li><a href="https://www.nlc.org/article/2026/12/07/congress-negotiating-new-continuing-resolution-to-avoid-a-government-shutdown/" target="_blank" rel="noopener">National League of Cities — Congress negotiating new CR</a></li>
+      </ul>
+    `
+  },
+
+    {
+    id: "sri-lanka-maldives-cyclone-alert-december-2026",
+    title: "Sri Lanka and Maldives Brace for Cyclone: Red Alert Issued as Deep Depression Intensifies",
+    subtitle: "A deep depression in the Bay of Bengal is forecast to intensify into a cyclonic storm by December 9, bringing heavy rainfall, flash floods and landslides to southern Sri Lanka and the Maldives.",
+    category: "Asia",
+    catClass: "asia",
+    author: "ClarixNews Asia Desk",
+    authorRole: "Weather & Disaster Preparedness",
+    authorInitials: "CN",
+    date: "December 9, 2026",
+    readTime: "6 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=1400&q=85&fit=crop",
+    tags: ["Sri Lanka Cyclone", "Maldives Weather", "Bay of Bengal", "Natural Disaster", "Weather Alert"],
+    content: `
+      <p>Sri Lanka and the Maldives are bracing for a possible cyclone on December 9, 2026, as authorities in both island nations issue warnings and prepare for heavy rainfall, flash floods and landslides.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">The Threat</div>
+        <div class="verdict-item"><span class="verdict-badge">System</span><span>A deep depression in the Bay of Bengal, moving west-southwest, is expected to intensify into a cyclonic storm.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Landfall window</span><span>December 9, around 5:30 PM local time, south of Sri Lanka.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Rainfall</span><span>100mm+ totals possible, with sudden heavy downpours increasing flash flood and landslide risk.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Alerts</span><span>Sri Lanka has issued a red alert; US Embassy in Colombo has issued a weather alert for island-wide impact.</span></div>
+      </div>
+
+      <h2>The Storm's Path</h2>
+      <p>Regional forecast models show the system:</p>
+      <ul>
+        <li>Originating as a deep depression in the Bay of Bengal</li>
+        <li>Moving west-southwest, south of Sri Lanka</li>
+        <li>Intensifying into a cyclonic storm by December 9 afternoon</li>
+        <li>Potentially affecting southern coastal areas of Sri Lanka most severely</li>
+      </ul>
+
+      <h2>Sri Lanka: Red Alert Issued</h2>
+      <p>Sri Lankan authorities have:</p>
+      <ul>
+        <li>Issued a red alert for southern and coastal districts</li>
+        <li>Warned of flash floods and landslides in hilly regions</li>
+        <li>Pre-positioned disaster response teams</li>
+      </ul>
+
+      <h2>The Maldives: Monitoring Closely</h2>
+      <p>The Maldives, a low-lying island nation, is particularly vulnerable to:</p>
+      <ul>
+        <li>Storm surge and coastal flooding</li>
+        <li>Strong winds damaging infrastructure</li>
+        <li>Disruption to tourism and fishing</li>
+      </ul>
+
+      <h2>Recent Cyclone History</h2>
+      <p>In December 2025, Cyclone Ditwah affected 2.2 million people across all districts of Sri Lanka, with 1.2 million identified as needing assistance. Recovery efforts are still ongoing.</p>
+
+      <h2>What Residents Should Do</h2>
+      <ol>
+        <li>Monitor official weather updates from meteorological departments</li>
+        <li>Avoid unnecessary travel in red-alert zones</li>
+        <li>Prepare emergency kits (water, food, medications, documents)</li>
+        <li>Identify safe shelter locations</li>
+        <li>Charge devices and conserve battery</li>
+      </ol>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>The Bay of Bengal's December cyclone season is intensifying — this is the third major system in recent weeks. Climate change is making these storms more frequent and more severe. For island nations like Sri Lanka and the Maldives, disaster preparedness isn't optional — it's existential.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.thehindu.com/news/international/sri-lanka-maldives-brace-for-possible-cyclone/article71791358.ece" target="_blank" rel="noopener">The Hindu — Sri Lanka, Maldives brace for possible cyclone</a></li>
+        <li><a href="https://economynext.com/sri-lanka-issues-red-alert-as-bay-of-bengal-deep-depression-heads-toward-cyclone-292316/" target="_blank" rel="noopener">EconomyNext — Sri Lanka issues red alert</a></li>
+        <li><a href="https://lk.usembassy.gov/weather-alert-u-s-embassy-in-sri-lanka-december-07-2026/" target="_blank" rel="noopener">US Embassy Sri Lanka — Weather Alert, December 7, 2026</a></li>
+      </ul>
+    `
+  },
+
+    {
+    id: "us-supreme-court-third-country-deportations-dhs-v-dvd-2026",
+    title: "Can the US Deport You to a Country You've Never Been To? The Supreme Court Weighs In",
+    subtitle: "On December 9, the Supreme Court hears oral arguments in DHS v. D.V.D., a case that could determine whether the government can deport immigrants to third countries where they have no connection — and no protection from persecution.",
+    category: "World",
+    catClass: "world",
+    author: "ClarixNews World Desk",
+    authorRole: "US Legal & Immigration Analysis",
+    authorInitials: "CN",
+    date: "December 9, 2026",
+    readTime: "9 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1400&q=85&fit=crop",
+    tags: ["Supreme Court", "Immigration", "Deportations", "Third-Country Removals", "DHS v DVD"],
+    content: `
+      <p>On Wednesday, December 9, 2026, the US Supreme Court will hear oral arguments in Department of Homeland Security v. D.V.D. — a case that asks whether the federal government can deport immigrants to countries other than their own, even if they have no connection to those countries and fear persecution there.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">The Case</div>
+        <div class="verdict-item"><span class="verdict-badge">Question</span><span>Can the US deport someone to a country they've never been to, where they have no ties and may face danger?</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Scale</span><span>Over 29,000 people have been deported under agreements with 36 countries, from El Salvador to Paraguay.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Legal precedent</span><span>A lower court ruled migrants need an opportunity to challenge removal if they fear persecution.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Human rights concern</span><span>HRW warns of human rights violations caused by the third-country deportation policy.</span></div>
+      </div>
+
+      <h2>What Are Third-Country Removals?</h2>
+      <p>Under the Trump administration, DHS signed agreements with 36 countries allowing the deportation of immigrants to nations other than their country of origin. These "third-country removals" mean:</p>
+      <ul>
+        <li>A Guatemalan could be deported to Paraguay</li>
+        <li>A Salvadoran could be sent to Costa Rica</li>
+        <li>An immigrant with no connection to, or protection in, the receiving country</li>
+      </ul>
+
+      <h2>The Legal Question</h2>
+      <p>The case hinges on whether immigrants have the right to:</p>
+      <ol>
+        <li>Challenge deportation to a specific country</li>
+        <li>Present evidence of persecution risk in that country</li>
+        <li>Seek protection under the Convention Against Torture (CAT)</li>
+      </ol>
+
+      <h2>The Lower Court's Ruling</h2>
+      <p>A federal appeals court ruled that migrants <strong>must</strong> have an opportunity to challenge removal to a country if they fear persecution there. The Supreme Court is now reviewing that decision.</p>
+
+      <h2>The Administration's Position</h2>
+      <p>DHS argues that:</p>
+      <ul>
+        <li>The executive branch has broad authority over deportation destinations</li>
+        <li>Third-country agreements expand removal options and speed up deportations</li>
+        <li>Immigrants do not have a right to choose their deportation country</li>
+      </ul>
+
+      <h2>Human Rights Concerns</h2>
+      <p>Human Rights Watch warns that the policy:</p>
+      <ul>
+        <li>Violates international refugee protections</li>
+        <li>Exposes deportees to persecution, violence, or death</li>
+        <li>Creates a "refugee roulette" where safety depends on which country you're sent to</li>
+      </ul>
+
+      <h2>What Happens Next</h2>
+      <p>The Supreme Court's decision, expected by June 2027, will determine:</p>
+      <ul>
+        <li>Whether the policy continues as-is</li>
+        <li>Whether immigrants gain the right to challenge specific deportation destinations</li>
+        <li>The scope of executive power over immigration enforcement</li>
+      </ul>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>This case isn't just about immigration — it's about whether the US government can exile people to places where they have no community, no language, and no protection. The Supreme Court's ruling will define the limits of deportation power for decades.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/" target="_blank" rel="noopener">SCOTUSblog — Justices to hear challenge to third-party deportations</a></li>
+        <li><a href="https://www.hrw.org/news/2026/12/08/us-supreme-court-to-meet-on-third-country-deportations" target="_blank" rel="noopener">Human Rights Watch — Supreme Court to meet on third-country deportations</a></li>
+        <li><a href="https://www.americanimmigrationcouncil.org/fact-sheet/third-country-removals/" target="_blank" rel="noopener">American Immigration Council — What are third-country removals?</a></li>
+      </ul>
+    `
+  },
+
+    {
+    id: "ukraine-deadliest-winter-drone-attacks-civilians-2026",
+    title: "Ukraine's Deadliest Winter: Drone Strikes Force Children Underground as Civilian Toll Mounts",
+    subtitle: "Large-scale Russian daytime drone attacks continue for the third consecutive day, killing and injuring civilians across Ukraine. UNICEF warns of a humanitarian crisis as winter deepens.",
+    category: "World",
+    catClass: "world",
+    author: "ClarixNews World Desk",
+    authorRole: "Conflict & Humanitarian Reporting",
+    authorInitials: "CN",
+    date: "December 9, 2026",
+    readTime: "7 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1400&q=85&fit=crop",
+    tags: ["Ukraine War", "Drone Attacks", "UNICEF", "Civilian Casualties", "Winter Crisis"],
+    content: `
+      <p>For the third day in a row, Russian armed forces have launched large-scale daytime drone strikes across Ukraine, killing and injuring civilians and forcing children underground as the country enters what UN agencies are calling its "deadliest winter."</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">The Situation</div>
+        <div class="verdict-item"><span class="verdict-badge">Pattern</span><span>Daytime drone attacks — a shift from previous nighttime operations — targeting civilian areas.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Impact</span><span>Children forced into basements and shelters, disrupting education and causing psychological trauma.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Humanitarian crisis</span><span>Winter conditions compound the danger, with heating, water and electricity infrastructure under attack.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Ukraine's response</span><span>Drone forces hit over 16,000 Russian targets in one week, including nearly 5,000 troops.</span></div>
+      </div>
+
+      <h2>The New Pattern: Daytime Strikes</h2>
+      <p>Since December 6, Russian forces have shifted to daytime drone operations — a tactical change that:</p>
+      <ul>
+        <li>Maximizes civilian casualties (people are outside during the day)</li>
+        <li>Disrupts daily life, work and schooling</li>
+        <li>Tests Ukrainian air defense capacity under daylight conditions</li>
+      </ul>
+
+      <h2>Children Underground</h2>
+      <p>UNICEF reports that children in affected regions are spending hours in basements and shelters, leading to:</p>
+      <ul>
+        <li>Missed schooling and educational setbacks</li>
+        <li>Psychological trauma and anxiety</li>
+        <li>Physical health risks from cold, damp conditions</li>
+      </ul>
+
+      <h2>The Winter Factor</h2>
+      <p>December temperatures in Ukraine range from -5°C to -15°C. Attacks on energy infrastructure mean:</p>
+      <ul>
+        <li>No heating in homes and hospitals</li>
+        <li>Frozen water pipes</li>
+        <li>Limited medical care capacity</li>
+      </ul>
+
+      <h2>Ukraine's Asymmetric Response</h2>
+      <p>Ukrainian unmanned systems units have struck over 16,000 Russian targets in the past week alone, including:</p>
+      <ul>
+        <li>Nearly 5,000 troops (of whom 175 were killed in one 24-hour period)</li>
+        <li>Military logistics in occupied Crimea</li>
+        <li>Highways and supply lines</li>
+      </ul>
+
+      <h2>The Civilian Toll</h2>
+      <p>In Zaporizhzhia, a drone attack struck people taking photographs in front of the city's iconic architecture — a reminder that no moment of normalcy is safe.</p>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>This winter will test Ukraine's resilience more than any since the full-scale invasion began. The combination of drone saturation, energy infrastructure destruction, and freezing temperatures creates a humanitarian emergency that requires sustained international support — not just military aid, but winter relief.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://news.un.org/en/story/2026/12/1168957" target="_blank" rel="noopener">UN News — Drone strikes force children underground</a></li>
+        <li><a href="https://ukraine.un.org/en/327052-large-scale-russian-daytime-drone-attacks-kill-and-injure-civilians-across-ukraine" target="_blank" rel="noopener">UN Ukraine — Large-scale Russian daytime drone attacks</a></li>
+        <li><a href="https://united24media.com/war-in-ukraine/ukraines-drone-forces-hit-over-16000-russian-targets-in-one-week-including-nearly-5000-troops-25031" target="_blank" rel="noopener">United24 Media — Ukraine's drone forces hit over 16,000 targets</a></li>
+      </ul>
+    `
+  },
+
+    {
+    id: "us-iran-sanctions-devastating-response-december-2026",
+    title: "The US Tightens the Screw: New Iran Sanctions Target Oil Networks Amid 'Devastating Response' Threats",
+    subtitle: "Washington imposed new sanctions on Iranian oil facilitators and front companies this week, as Treasury Secretary Bessent predicts economic collapse will force Tehran into concessions. But the path to diplomacy remains unclear.",
+    category: "World",
+    catClass: "world",
+    author: "ClarixNews World Desk",
+    authorRole: "Geopolitics & Sanctions Analysis",
+    authorInitials: "CN",
+    date: "December 9, 2026",
+    readTime: "8 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1400&q=85&fit=crop",
+    tags: ["Iran Sanctions", "US Treasury", "Oil Sanctions", "Iran Nuclear Deal", "Middle East Geopolitics"],
+    content: `
+      <p>The United States unveiled new Iran-related sanctions this week, targeting dozens of people, entities and vessels linked to Iranian oil networks — part of what Treasury Secretary Scott Bessent called a strategy to bring Tehran's economy to collapse.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">At a Glance</div>
+        <div class="verdict-item"><span class="verdict-badge">Scope</span><span>New sanctions target front companies and shipping facilitators linked to Viktor Baranskyi, a former Ukrainian MP.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">US position</span><span>Treasury predicts economic collapse will force Iran into concessions on nuclear and regional issues.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Iran's response</span><span>Tehran says it wants a "real peace deal" but rejects preconditions, as a missile was downed over Riyadh.</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Diplomatic path</span><span>Unclear — Trump says Tehran has 'no oil' and that Washington doesn't 'need to deal with Iran any more.'</span></div>
+      </div>
+
+      <h2>What the New Sanctions Target</h2>
+      <p>The sanctions, announced by the US Treasury, focus on:</p>
+      <ul>
+        <li>Front companies used to obscure Iranian oil shipments</li>
+        <li>Shipping facilitators and vessel operators</li>
+        <li>Networks linked to Viktor Baranskyi, a former Ukrainian MP allegedly involved in sanctions evasion</li>
+      </ul>
+
+      <h2>The 'Devastating Response' Doctrine</h2>
+      <p>Treasury Secretary Bessent has articulated a strategy of maximum economic pressure: push Iran's economy toward collapse, then offer relief in exchange for concessions on:</p>
+      <ul>
+        <li>Nuclear enrichment levels</li>
+        <li>Ballistic missile program</li>
+        <li>Regional proxy activities (Hezbollah, Houthis, Iraqi militias)</li>
+      </ul>
+
+      <h2>The Diplomatic Contradiction</h2>
+      <p>While Iran signals willingness to negotiate a "real peace deal," the Trump administration's public stance — that Tehran has "no oil" and doesn't need to be dealt with — suggests sanctions may be an end in themselves rather than leverage for talks.</p>
+
+      <h2>Regional Flashpoints</h2>
+      <p>The sanctions announcement coincided with:</p>
+      <ul>
+        <li>A missile downed over Riyadh, raising tensions</li>
+        <li>Continued Houthi attacks on Red Sea shipping</li>
+        <li>Israeli military operations in Lebanon and Syria</li>
+      </ul>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>The sanctions regime is working as designed — Iran's economy is under severe strain. But the question remains: is the goal diplomacy, or is economic strangulation the policy itself? Without a clear offramp, the region risks escalation without resolution.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh" target="_blank" rel="noopener">Al Jazeera — Iran war live: US unveils new sanctions</a></li>
+        <li><a href="https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network" target="_blank" rel="noopener">Euronews — US threatens Iran with 'devastating response'</a></li>
+        <li><a href="https://www.securitycouncilreport.org/whatsinblue/2026/12/iran-briefing-on-resolution-2231-and-the-1737-sanctions-committee.php" target="_blank" rel="noopener">Security Council Report — Iran sanctions briefing</a></li>
+      </ul>
+    `
+  },
+
+    {
     id: "pakistan-russia-summit-2026-16-agreements-energy-trade-connectivity",
     title: "The Moscow Breakthrough: Pakistan's 16-Agreement Summit With Russia, Explained",
     subtitle: "From energy security to the International North-South Transport Corridor — what PM Shehbaz Sharif and President Putin actually agreed in four days, and why it reshapes Pakistan's strategic options.",
