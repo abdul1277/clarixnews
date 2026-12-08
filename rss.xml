@@ -1,5 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
+  <title>ClarixNews — Latest Articles</title>
+  <link>https://clarixnews.vercel.app/</link>
+  <description>Latest news, explainers and practical guides from ClarixNews.</description>
+  <language>en</language>
+  <lastBuildDate>Tue, 08 Dec 2026 17:17:27 GMT</lastBuildDate>
+    <item>
+      <title>Congress Races to Avert Christmas Shutdown: 29% Odds of Government Closure by December 12</title>
+      <link>https://clarixnews.vercel.app/article.html?id=us-government-shutdown-december-12-deadline-2026</link>
+      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=us-government-shutdown-december-12-deadline-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>World</category>
+      <description>US lawmakers are scrambling to pass a continuing resolution before the December 11 funding deadline, but competing Republican spending plans and Trump threats complicate negotiations. Prediction markets give a 29% chance of shutdown.</description>
+    </item>
+    <item>
+      <title>Sri Lanka and Maldives Brace for Cyclone: Red Alert Issued as Deep Depression Intensifies</title>
+      <link>https://clarixnews.vercel.app/article.html?id=sri-lanka-maldives-cyclone-alert-december-2026</link>
+      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=sri-lanka-maldives-cyclone-alert-december-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Asia</category>
+      <description>A deep depression in the Bay of Bengal is forecast to intensify into a cyclonic storm by December 9, bringing heavy rainfall, flash floods and landslides to southern Sri Lanka and the Maldives.</description>
+    </item>
+    <item>
+      <title>Can the US Deport You to a Country You&apos;ve Never Been To? The Supreme Court Weighs In</title>
+      <link>https://clarixnews.vercel.app/article.html?id=us-supreme-court-third-country-deportations-dhs-v-dvd-2026</link>
+      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=us-supreme-court-third-country-deportations-dhs-v-dvd-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>World</category>
+      <description>On December 9, the Supreme Court hears oral arguments in DHS v. D.V.D., a case that could determine whether the government can deport immigrants to third countries where they have no connection — and no protection from persecution.</description>
+    </item>
+    <item>
+      <title>Ukraine&apos;s Deadliest Winter: Drone Strikes Force Children Underground as Civilian Toll Mounts</title>
+      <link>https://clarixnews.vercel.app/article.html?id=ukraine-deadliest-winter-drone-attacks-civilians-2026</link>
+      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=ukraine-deadliest-winter-drone-attacks-civilians-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>World</category>
+      <description>Large-scale Russian daytime drone attacks continue for the third consecutive day, killing and injuring civilians across Ukraine. UNICEF warns of a humanitarian crisis as winter deepens.</description>
+    </item>
+    <item>
+      <title>The US Tightens the Screw: New Iran Sanctions Target Oil Networks Amid &apos;Devastating Response&apos; Threats</title>
+      <link>https://clarixnews.vercel.app/article.html?id=us-iran-sanctions-devastating-response-december-2026</link>
+      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=us-iran-sanctions-devastating-response-december-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>World</category>
+      <description>Washington imposed new sanctions on Iranian oil facilitators and front companies this week, as Treasury Secretary Bessent predicts economic collapse will force Tehran into concessions. But the path to diplomacy remains unclear.</description>
+    </item>
+    <item>
+      <title>The Moscow Breakthrough: Pakistan&apos;s 16-Agreement Summit With Russia, Explained</title>
+      <link>https://clarixnews.vercel.app/article.html?id=pakistan-russia-summit-2026-16-agreements-energy-trade-connectivity</link>
+      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=pakistan-russia-summit-2026-16-agreements-energy-trade-connectivity</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Pakistan</category>
+      <description>From energy security to the International North-South Transport Corridor — what PM Shehbaz Sharif and President Putin actually agreed in four days, and why it reshapes Pakistan&apos;s strategic options.</description>
+    </item>
     <item>
       <title>Pakistan Hosts Saudi Arabia and Türkiye for Second Makkah Defence Alliance Meeting: What Was Agreed?</title>
       <link>https://clarixnews.vercel.app/article.html?id=pakistan-saudi-turkiye-makkah-defence-alliance-islamabad-meeting-2026</link>
@@ -24,11 +77,6 @@
       <category>Technology</category>
       <description>OpenAI has filed counterclaims in a California federal court, accusing Apple of taking confidential information through a former employee and pressuring shared suppliers. Apple disputes the allegations, and the claims remain unresolved.</description>
     </item>
-  <title>ClarixNews — Latest Articles</title>
-  <link>https://clarixnews.vercel.app/</link>
-  <description>Latest news, explainers and practical guides from ClarixNews.</description>
-  <language>en</language>
-  <lastBuildDate>Sat, 28 Nov 2026 16:00:00 GMT</lastBuildDate>
     <item>
       <title>New Technology, Old Questions: What the Federal Reserve Is Actually Asking About AI</title>
       <link>https://clarixnews.vercel.app/article.html?id=fed-jefferson-ai-economy-old-questions-2026</link>
@@ -356,77 +404,5 @@
       <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
       <category>World</category>
       <description>Category 3 landfall left millions without power and early insured losses estimated at $8–12 billion. Federal response speed is under scrutiny after last season&apos;s delays.</description>
-    </item>
-    <item>
-      <title>US Midterms 2026: Control of Congress Goes to the Voters as the Trump Era Faces Its First Referendum</title>
-      <link>https://clarixnews.vercel.app/article.html?id=us-midterm-elections-2026-congress-balance-power-preview</link>
-      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=us-midterm-elections-2026-congress-balance-power-preview</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <category>World</category>
-      <description>With Election Day on November 3, narrow House margins, a razor-thin Senate, and an economy-and-AI ballot make 2026 one of the most consequential midterms in a generation.</description>
-    </item>
-    <item>
-      <title>One Week After Lung Surgery, Pope Leo XIV Appears at Gemelli Hospital Window to Bless Crowds</title>
-      <link>https://clarixnews.vercel.app/article.html?id=pope-leo-xiv-first-public-appearance-vatican-return-october-2026</link>
-      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=pope-leo-xiv-first-public-appearance-vatican-return-october-2026</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <category>World</category>
-      <description>The pontiff&apos;s brief appearance — pale but smiling — ends days of global concern. Vatican confirms recovery is &apos;on track&apos; and a return to the Vatican is expected within weeks.</description>
-    </item>
-    <item>
-      <title>How to Build an AI Career in 2026: Skills, Projects, Portfolio and a Realistic 90-Day Roadmap</title>
-      <link>https://clarixnews.vercel.app/article.html?id=ai-career-roadmap-skills-portfolio-2026</link>
-      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=ai-career-roadmap-skills-portfolio-2026</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Career</category>
-      <description>A practical guide for students and career changers to move beyond AI hype, learn job-ready fundamentals, build credible projects and apply for entry-level opportunities.</description>
-    </item>
-    <item>
-      <title>Opinion: AI Should Make People More Capable, Not More Dependent</title>
-      <link>https://clarixnews.vercel.app/article.html?id=opinion-ai-tools-human-judgement-work-2026</link>
-      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=opinion-ai-tools-human-judgement-work-2026</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Opinion</category>
-      <description>The real test of artificial intelligence is not how much work it can generate, but whether people can use it to think more clearly, make better decisions and retain control.</description>
-    </item>
-    <item>
-      <title>AI Stock Market Boom Faces a Reality Check: Why Investors Are Questioning Big Tech&apos;s Trillion-Dollar Spending</title>
-      <link>https://clarixnews.vercel.app/article.html?id=global-ai-stock-selloff-investment-bubble-october-20-2026</link>
-      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=global-ai-stock-selloff-investment-bubble-october-20-2026</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Business</category>
-      <description>A sharp Nasdaq pullback, rising scrutiny of data-centre spending and uncertain returns are forcing investors to ask whether AI profits can catch up with AI investment.</description>
-    </item>
-    <item>
-      <title>Asian Stock Markets Slide as Oil Prices Rise and AI Earnings Put Investors on Edge</title>
-      <link>https://clarixnews.vercel.app/article.html?id=asian-markets-oil-prices-ai-earnings-october-20-2026</link>
-      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=asian-markets-oil-prices-ai-earnings-october-20-2026</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Business</category>
-      <description>South Korean and regional shares weaken amid geopolitical pressure, higher crude prices and a crucial week for major technology-company earnings.</description>
-    </item>
-    <item>
-      <title>Nvidia&apos;s Jensen Huang Urges German Industry to Embrace AI: What It Means for Manufacturing and Jobs</title>
-      <link>https://clarixnews.vercel.app/article.html?id=nvidia-jensen-huang-germany-industrial-ai-october-20-2026</link>
-      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=nvidia-jensen-huang-germany-industrial-ai-october-20-2026</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Technology</category>
-      <description>As AI moves beyond chatbots into robotics, vehicles and factory systems, Germany&apos;s industrial base faces a strategic choice: build local capability or depend heavily on outside technology.</description>
-    </item>
-    <item>
-      <title>One Month After the Viral Warning: What Has — and Hasn&apos;t — Changed at Anthropic and in AI Policy</title>
-      <link>https://clarixnews.vercel.app/article.html?id=anthropic-coxon-warning-one-month-later-frontier-act-momentum-2026</link>
-      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=anthropic-coxon-warning-one-month-later-frontier-act-momentum-2026</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Technology</category>
-      <description>Jacob Coxon&apos;s resignation thread reached 115 million people. Thirty days on, we track the FRONTIER Act&apos;s momentum, Evan Hubinger&apos;s &gt;10% extinction-risk claim, and what new data says about self-improving AI.</description>
-    </item>
-    <item>
-      <title>Oil on Edge: Brent Pushes Toward $90 as Yemen Strikes and Energy-Ceasefire Confusion Rattle Markets</title>
-      <link>https://clarixnews.vercel.app/article.html?id=oil-prices-brent-90-yemen-strikes-energy-ceasefire-october-2026</link>
-      <guid isPermaLink="true">https://clarixnews.vercel.app/article.html?id=oil-prices-brent-90-yemen-strikes-energy-ceasefire-october-2026</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Business</category>
-      <description>Aramco facilities hit by Houthi strikes, Ukraine disputes Trump&apos;s ceasefire claim, and gold holds above $4,100 — here&apos;s the complete investor picture for the week.</description>
     </item>
 </channel></rss>
