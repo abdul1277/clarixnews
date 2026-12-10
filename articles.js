@@ -1,6 +1,666 @@
 const ARTICLES = [
 
     {
+    id: "us-government-shutdown-deadline-december-12-2026",
+    title: "US Government Faces Shutdown on December 12: Congress Races to Pass Funding Bill",
+    subtitle: "With just days remaining, Congress must pass a continuing resolution before the December 11 deadline or face a partial government shutdown that would affect 800,000 federal employees.",
+    category: "Business",
+    catClass: "business",
+    author: "ClarixNews Politics Desk",
+    authorRole: "US Politics & Fiscal Policy",
+    authorInitials: "CN",
+    date: "December 10, 2026",
+    readTime: "8 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1523292562810-74ec09d66ce1?w=1400&q=85&fit=crop",
+    tags: ["Government Shutdown", "Congress", "Budget", "US Politics", "Continuing Resolution"],
+    content: `
+        <p>The United States government faces a potential shutdown starting December 12, 2026, as Congress has just days to pass a continuing resolution before the December 11 funding deadline expires.</p>
+
+        <div class="verdict-box">
+            <div class="verdict-title">Key Facts</div>
+            <div class="verdict-item"><span class="verdict-badge">Deadline</span><span>December 11, 2026 (midnight)</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Shutdown Risk</span><span>29% probability according to prediction markets</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Affected</span><span>800,000 federal employees</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Status</span><span>Congress negotiating urgently</span></div>
+        </div>
+
+        <h2>The Funding Crisis</h2>
+        <p>Federal government operations require annual appropriations from Congress. When funding expires:</p>
+        <ul>
+            <li>Non-essential government services cease</li>
+            <li>Federal employees are furloughed (sent home without pay)</li>
+            <li>Essential services continue (military, law enforcement, air traffic control)</li>
+            <li>Government contractors may not receive payment</li>
+        </ul>
+
+        <h2>Why December 11?</h2>
+        <p>The fiscal year runs October 1 through September 30, but Congress frequently passes short-term "continuing resolutions" (CRs) to avoid shutdowns while negotiating full-year budgets:</p>
+        <ul>
+            <li>Current CR expires December 11</li>
+            <li>Congress must pass either another CR or full appropriations</li>
+            <li>Political disagreements have stalled negotiations</li>
+            <li>Time pressure increasing as deadline approaches</li>
+        </ul>
+
+        <h2>Political Obstacles</h2>
+        
+        <h3>Republican Demands</h3>
+        <ul>
+            <li>Spending cuts to domestic programs</li>
+            <li>Border security funding increases</li>
+            <li>Policy riders on immigration enforcement</li>
+            <li>Reductions in climate and energy programs</li>
+        </ul>
+
+        <h3>Democratic Priorities</h3>
+        <ul>
+            <li>Maintaining current funding levels</li>
+            <li>Protecting social safety net programs</li>
+            <li>Climate and clean energy investments</li>
+            <li>Education and healthcare funding</li>
+        </ul>
+
+        <h3>Key Sticking Points</h3>
+        <ul>
+            <li>Discretionary spending caps</li>
+            <li>Ukraine and Israel aid packages</li>
+            <li>Immigration policy conditions</li>
+            <li>Debt ceiling considerations</li>
+        </ul>
+
+        <h2>Prediction Market Analysis</h2>
+        <p>Betting markets provide real-time probability assessments:</p>
+        
+        <table class="compare-table">
+            <thead>
+                <tr><th>Platform</th><th>Shutdown Probability</th><th>Timestamp</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Polymarket</td><td>29%</td><td>December 10, 2026</td></tr>
+                <tr><td>Kalshi</td><td>31%</td><td>December 10, 2026</td></tr>
+                <tr><td>Manifold Markets</td><td>27%</td><td>December 10, 2026</td></tr>
+            </tbody>
+        </table>
+
+        <p>These odds suggest a roughly 70% chance that Congress will reach agreement before the deadline.</p>
+
+        <h2>Economic Impact of a Shutdown</h2>
+        
+        <h3>Direct Effects</h3>
+        <ul>
+            <li><strong>Federal workers:</strong> ~800,000 employees furloughed</li>
+            <li><strong>Government services:</strong> National parks, museums, passport processing delayed</li>
+            <li><strong>Research:</strong> NIH, NSF grant processing halted</li>
+            <li><strong>Regulatory:</strong> FDA approvals, EPA permits delayed</li>
+        </ul>
+
+        <h3>Indirect Effects</h3>
+        <ul>
+            <li><strong>Contractors:</strong> Federal contractors may not receive payment</li>
+            <li><strong>Local economies:</strong> Areas with high federal employment hit hardest</li>
+            <li><strong>Consumer confidence:</strong> Uncertainty affects spending decisions</li>
+            <li><strong>Financial markets:</strong> Typically limited impact unless prolonged</li>
+        </ul>
+
+        <h3>Historical Precedents</h3>
+        <ul>
+            <li><strong>2018-2019:</strong> 35-day shutdown (longest in US history) cost estimated $11 billion</li>
+            <li><strong>2013:</strong> 16-day shutdown reduced GDP growth by 0.6%</li>
+            <li><strong>1995-1996:</strong> 21-day shutdown led to political backlash</li>
+        </ul>
+
+        <h2>What Would Shut Down?</h2>
+        
+        <h3>Non-Essential Services (Would Close)</h3>
+        <ul>
+            <li>National parks and monuments</li>
+            <li>Smithsonian museums</li>
+            <li>Passport and visa processing (delayed)</li>
+            <li>Small Business Administration loans</li>
+            <li>Federal research grants</li>
+            <li>IRS taxpayer assistance (limited)</li>
+        </ul>
+
+        <h3>Essential Services (Would Continue)</h3>
+        <ul>
+            <li>Military operations and personnel</li>
+            <li>Law enforcement (FBI, DEA, etc.)</li>
+            <li>Air traffic control</li>
+            <li>Social Security and Medicare payments</li>
+            <li>Postal service (self-funded)</li>
+            <li>Border protection</li>
+        </ul>
+
+        <h2>Congressional Negotiations</h2>
+        
+        <h3>Current Proposals</h3>
+        <ul>
+            <li><strong>House:</strong> Passed partisan funding bill with policy riders</li>
+            <li><strong>Senate:</strong> Considering bipartisan "clean" CR</li>
+            <li><strong>White House:</strong> Threatens veto of House bill</li>
+        </ul>
+
+        <h3>Possible Compromises</h3>
+        <ul>
+            <li>Short-term CR (2-4 weeks) to allow more negotiation time</li>
+            <li>"Laddered" approach: funding some agencies, others on CR</li>
+            <li>Targeted spending cuts in non-controversial areas</li>
+            <li>Separate Ukraine/Israel aid from continuing resolution</li>
+        </ul>
+
+        <h2>Public Opinion</h2>
+        <p>Polls show Americans largely oppose government shutdowns:</p>
+        <ul>
+            <li>70%+ oppose shutdown regardless of which party blamed</li>
+            <li>Voters typically blame both parties</li>
+            <li>Federal employees and contractors particularly concerned</li>
+            <li>Political risk for vulnerable members in 2026 elections</li>
+        </ul>
+
+        <h2>Timeline to December 11</h2>
+        
+        <h3>What Needs to Happen</h3>
+        <ul>
+            <li><strong>December 10:</strong> Final negotiations; leadership meetings</li>
+            <li><strong>December 11 (day):</strong> House and Senate votes if agreement reached</li>
+            <li><strong>December 11 (evening):</strong> Bill to President for signature</li>
+            <li><strong>December 12 (12:01 AM):</strong> Shutdown begins if no bill signed</li>
+        </ul>
+
+        <h3>Contingency Plans</h3>
+        <ul>
+            <li>Federal agencies preparing furlough notices</li>
+            <li>Contractors reviewing force majeure clauses</li>
+            <li>States preparing to fill service gaps</li>
+            <li>Financial markets monitoring closely</li>
+        </ul>
+
+        <h2>ClarixNews Analysis</h2>
+        <p>The December 11 deadline represents a high-stakes game of political chicken. While prediction markets suggest a 70% chance of avoiding shutdown, the political incentives are misaligned: both parties believe the other will bear more blame, creating conditions for miscalculation. A short-term extension appears most likely, kicking the can down the road once again. However, the underlying budget disputes—immigration, Ukraine aid, spending levels—remain unresolved and will resurface in early 2027 with even higher stakes.</p>
+
+        <h2>Sources</h2>
+        <ul>
+            <li><a href="https://www.congress.gov" target="_blank" rel="noopener">Congress.gov - Legislative tracker</a></li>
+            <li><a href="https://www.polymarket.com" target="_blank" rel="noopener">Polymarket - Shutdown probability</a></li>
+            <li><a href="https://www.cbo.gov" target="_blank" rel="noopener">Congressional Budget Office - Budget analysis</a></li>
+        </ul>
+    `
+  },
+
+    {
+    id: "jonbenet-ramsey-netflix-series-december-2026",
+    title: "Netflix's 'The Murder of JonBenét Ramsey' Premieres: 30 Years Later, Case Remains Unsolved",
+    subtitle: "A new Netflix limited series starring Melissa McCarthy and Clive Owen explores the 1996 murder of 6-year-old JonBenét Ramsey, as advances in DNA technology offer new hope for solving the case.",
+    category: "World",
+    catClass: "world",
+    author: "ClarixNews Culture Desk",
+    authorRole: "True Crime & Media Analysis",
+    authorInitials: "CN",
+    date: "December 10, 2026",
+    readTime: "10 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1400&q=85&fit=crop",
+    tags: ["JonBenét Ramsey", "Netflix", "True Crime", "Cold Cases", "DNA Technology"],
+    content: `
+        <p>A new Netflix limited series "The Murder of JonBenét Ramsey" premieres on December 10, 2026, three decades after the 6-year-old beauty queen was found dead in her family's Boulder, Colorado home on December 26, 1996.</p>
+
+        <div class="verdict-box">
+            <div class="verdict-title">Case Overview</div>
+            <div class="verdict-item"><span class="verdict-badge">Victim</span><span>JonBenét Patricia Ramsey, age 6</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Date</span><span>December 26, 1996</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Status</span><span>Unsolved homicide</span></div>
+            <div class="verdict-item"><span class="verdict-badge">New Development</span><span>Netflix series + advances in DNA technology</span></div>
+        </div>
+
+        <h2>The Original Case</h2>
+        <p>On December 26, 1996, Patsy Ramsey discovered a ransom note demanding $118,000. Hours later, John Ramsey found his daughter's body in the basement of their home. The case shocked America and remains one of the most infamous unsolved murders.</p>
+
+        <h2>Key Facts</h2>
+        <ul>
+            <li><strong>Victim:</strong> JonBenét Patricia Ramsey, 6 years old</li>
+            <li><strong>Date:</strong> December 26, 1996</li>
+            <li><strong>Location:</strong> Boulder, Colorado</li>
+            <li><strong>Cause of death:</strong> Strangulation and skull fracture</li>
+            <li><strong>Status:</strong> Unsolved</li>
+        </ul>
+
+        <h2>The Investigation</h2>
+        <p>The Boulder Police Department faced intense criticism for mishandling the crime scene:</p>
+        <ul>
+            <li>Crime scene contaminated within hours</li>
+            <li>Family members allowed to move through the house</li>
+            <li>Ransom note removed from scene</li>
+            <li>Multiple agencies involved (FBI, local police, DA)</li>
+        </ul>
+
+        <h2>Suspects Over the Years</h2>
+        
+        <h3>The Ramsey Family</h3>
+        <ul>
+            <li>John Ramsey (father) - business executive</li>
+            <li>Patsy Ramsey (mother) - former beauty queen</li>
+            <li>Burke Ramsey (brother, age 9 at the time)</li>
+            <li>All denied involvement; no charges filed</li>
+        </ul>
+
+        <h3>Other Suspects</h3>
+        <ul>
+            <li>John Mark Karr (confessed in 2006, DNA cleared him)</li>
+            <li>Gary Oliva (died in prison, person of interest)</li>
+            <li>Various unnamed persons of interest</li>
+        </ul>
+
+        <h2>Evidence</h2>
+        <p>Key evidence in the case:</p>
+        <ul>
+            <li><strong>Ransom note:</strong> 2.5 pages, handwritten, demanded $118,000</li>
+            <li><strong>DNA:</strong> Male DNA found on JonBenét's clothing (unidentified)</li>
+            <li><strong>Fiber evidence:</strong> From family clothing</li>
+            <li><strong>Garrote:</strong> Nylon cord used in strangulation</li>
+            <li><strong>Pineapple:</strong> Found in JonBenét's system (eaten shortly before death)</li>
+        </ul>
+
+        <h2>Theories</h2>
+        <p>Multiple theories have emerged over the decades:</p>
+
+        <h3>Intruder Theory</h3>
+        <ul>
+            <li>Unknown person broke into the home</li>
+            <li>Intended kidnapping gone wrong</li>
+            <li>Supported by unidentified male DNA</li>
+        </ul>
+
+        <h3>Family Involvement Theory</h3>
+        <ul>
+            <li>Accidental death covered up</li>
+            <li>Brother Burke accidentally killed sister</li>
+            <li>Parents staged the scene and ransom note</li>
+        </ul>
+
+        <h2>The Netflix Series</h2>
+        <p>"The Murder of JonBenét Ramsey" is a scripted limited series:</p>
+        <ul>
+            <li><strong>Premiere:</strong> December 10, 2026</li>
+            <li><strong>Cast:</strong> Melissa McCarthy as Patsy Ramsey, Clive Owen as John Ramsey</li>
+            <li><strong>Approach:</strong> Explores multiple theories and perspectives</li>
+            <li><strong>Controversy:</strong> Ramsey family criticized the series, saying they were never consulted</li>
+        </ul>
+
+        <h2>Family Response</h2>
+        <p>The Ramsey family has spoken out against the Netflix series:</p>
+        <ul>
+            <li>John Ramsey: "Exploitative and disrespectful"</li>
+            <li>Family statement: "No consultation with the family"</li>
+            <li>Burke Ramsey: Filed lawsuit (outcome pending)</li>
+            <li>Concerns about re-traumatization</li>
+        </ul>
+
+        <h2>New DNA Technology</h2>
+        <p>Advances in genetic genealogy offer hope:</p>
+        <ul>
+            <li><strong>Genetic genealogy:</strong> Used to solve Golden State Killer case</li>
+            <li><strong>Touch DNA:</strong> Can extract DNA from minimal samples</li>
+            <li><strong>DNA databases:</strong> Growing consumer DNA databases (23andMe, Ancestry)</li>
+            <li><strong>Cold case reviews:</strong> Many cases being re-examined with new tech</li>
+        </ul>
+
+        <h2>Similar Cases Solved</h2>
+        <p>Genetic genealogy has solved other cold cases:</p>
+        <ul>
+            <li><strong>Golden State Killer (2018):</strong> Joseph James DeAngelo identified</li>
+            <li><strong>Grim Sleeper (2010):</strong> Lonnie Franklin Jr. convicted</li>
+            <li><strong>Buckskin Girl (2018):</strong> Marcia King identified after 36 years</li>
+            <li><strong>Boy in the Box (2022):</strong> Joseph Augustus Zarelli identified after 65 years</li>
+        </ul>
+
+        <h2>Current Status</h2>
+        <p>As of 2026:</p>
+        <ul>
+            <li>Case remains open and unsolved</li>
+            <li>Boulder Police Department continues to investigate</li>
+            <li>DNA evidence preserved for future testing</li>
+            <li>Statute of limitations expired for most charges</li>
+            <li>Murder has no statute of limitations</li>
+        </ul>
+
+        <h2>ClarixNews Analysis</h2>
+        <p>Thirty years later, the JonBenét Ramsey case remains America's most haunting unsolved child murder. The Netflix series will introduce a new generation to the tragedy, but it also raises questions about the ethics of true crime entertainment and the impact on victims' families. The most promising development is the potential for new DNA technology to finally identify the unknown male DNA found at the scene. If genetic genealogy can solve decades-old cases like the Golden State Killer, perhaps it can bring closure to the Ramsey family and justice for JonBenét.</p>
+
+        <h2>Sources</h2>
+        <ul>
+            <li><a href="https://www.netflix.com/tudum" target="_blank" rel="noopener">Netflix Tudum - Series information</a></li>
+            <li><a href="https://bouldercolorado.gov" target="_blank" rel="noopener">City of Boulder - Case information</a></li>
+            <li><a href="https://en.wikipedia.org" target="_blank" rel="noopener">Wikipedia - The Murder of JonBenét Ramsey</a></li>
+        </ul>
+    `
+  },
+
+    {
+    id: "federal-reserve-rate-hike-december-2026-4-25-percent",
+    title: "Fed Raises Interest Rates to 4.25%: Borrowing Costs Hit 16-Year High",
+    subtitle: "The Federal Reserve raised its benchmark interest rate by 25 basis points to 4-4.25% on December 9, 2026, marking the second rate hike of the year as inflation remains above target.",
+    category: "Business",
+    catClass: "business",
+    author: "ClarixNews Business Desk",
+    authorRole: "Economics & Monetary Policy",
+    authorInitials: "CN",
+    date: "December 10, 2026",
+    readTime: "9 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1526304640581-d3db84709c48?w=1400&q=85&fit=crop",
+    tags: ["Federal Reserve", "Interest Rates", "Inflation", "Monetary Policy", "US Economy"],
+    content: `
+        <p>The Federal Reserve raised its benchmark interest rate by 25 basis points to a target range of 4% to 4.25% in its December 9, 2026 meeting, marking the second rate hike of the year as the central bank continues its fight against persistent inflation.</p>
+
+        <div class="verdict-box">
+            <div class="verdict-title">Key Facts</div>
+            <div class="verdict-item"><span class="verdict-badge">Rate Decision</span><span>+25 basis points to 4.00-4.25%</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Vote</span><span>Unanimous decision by FOMC</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Primary Concern</span><span>Persistent inflation above 2% target</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Next Meeting</span><span>January 28-29, 2027</span></div>
+        </div>
+
+        <h2>The Decision</h2>
+        <p>The Federal Open Market Committee voted unanimously to raise the federal funds rate by a quarter percentage point, bringing borrowing costs to their highest level in 16 years. The decision reflects the Fed's ongoing commitment to bringing inflation back to its 2% target.</p>
+
+        <h2>Why the Fed Raised Rates</h2>
+        <p>Despite some signs of economic cooling, inflation remains stubbornly above the Fed's 2% target. Key factors driving the decision:</p>
+        <ul>
+            <li>Core PCE inflation still running at 3.1% (above 2% target)</li>
+            <li>Strong labor market with unemployment at 4.2%</li>
+            <li>Consumer spending remains resilient</li>
+            <li>Services inflation proving difficult to tame</li>
+        </ul>
+
+        <h2>Economic Context</h2>
+        <p>The US economy has shown surprising resilience throughout 2026:</p>
+        <ul>
+            <li>GDP growth: 2.8% annualized in Q3 2026</li>
+            <li>Job creation: 180,000 new jobs in November</li>
+            <li>Consumer confidence: Holding steady despite rate hikes</li>
+            <li>Stock market: S&P 500 up 15% year-to-date</li>
+        </ul>
+
+        <h2>Market Reaction</h2>
+        <p>Financial markets reacted mixed to the decision:</p>
+        <ul>
+            <li>S&P 500: Down 0.8% in afternoon trading</li>
+            <li>Dow Jones: Down 245 points</li>
+            <li>10-year Treasury yield: Up to 4.35%</li>
+            <li>US Dollar Index: Up 0.4%</li>
+            <li>Gold: Down 1.2% to $2,015/oz</li>
+        </ul>
+
+        <h2>Impact on Borrowers</h2>
+        <p>The rate hike will increase borrowing costs across the economy:</p>
+        <ul>
+            <li><strong>Mortgages:</strong> 30-year fixed rates expected to rise to 7.2%</li>
+            <li><strong>Auto loans:</strong> Average rates now 8.5% for new cars</li>
+            <li><strong>Credit cards:</strong> Average APR now 22.8%</li>
+            <li><strong>Student loans:</strong> Variable rates will increase</li>
+            <li><strong>Business loans:</strong> Prime rate rises to 7.5%</li>
+        </ul>
+
+        <h2>Housing Market Impact</h2>
+        <p>Higher mortgage rates continue to squeeze the housing market:</p>
+        <ul>
+            <li>Home sales down 18% year-over-year</li>
+            <li>Median home price: $385,000 (still elevated)</li>
+            <li>Mortgage applications down 25% from 2025 levels</li>
+            <li>First-time buyers increasingly priced out</li>
+        </ul>
+
+        <h2>Inflation Breakdown</h2>
+        <p>While headline inflation has cooled, core measures remain elevated:</p>
+        <ul>
+            <li>Headline CPI: 3.4% (down from 4.1% in January)</li>
+            <li>Core CPI (ex-food & energy): 3.8%</li>
+            <li>Services inflation: 4.2% (sticky component)</li>
+            <li>Goods inflation: 1.8% (cooling)</li>
+            <li>Shelter costs: 5.1% (major driver)</li>
+        </ul>
+
+        <h2>What the Fed's Dot Plot Shows</h2>
+        <p>Fed officials' projections suggest:</p>
+        <ul>
+            <li>Terminal rate: 4.5-4.75% (one more hike possible)</li>
+            <li>Rate cuts: Not expected until Q3 2027</li>
+            <li>Inflation forecast: 2.5% by end of 2027</li>
+            <li>GDP growth forecast: 2.2% for 2027</li>
+        </ul>
+
+        <h2>ClarixNews Analysis</h2>
+        <p>The Fed's December rate hike reflects a difficult balancing act. With inflation still above target but the economy showing resilience, the central bank is walking a tightrope between fighting inflation and avoiding recession. The risk now is that the Fed overtightens, pushing the economy into recession just as inflation is finally coming under control. With mortgage rates above 7%, credit card APRs near 23%, and business borrowing costs rising, the cumulative effect of rate hikes is building.</p>
+
+        <h2>Sources</h2>
+        <ul>
+            <li><a href="https://www.federalreserve.gov" target="_blank" rel="noopener">Federal Reserve - FOMC Statement</a></li>
+            <li><a href="https://www.cnbc.com" target="_blank" rel="noopener">CNBC - Fed interest rate decision</a></li>
+            <li><a href="https://www.usatoday.com" target="_blank" rel="noopener">USA Today - Fed hikes rates to fight inflation</a></li>
+        </ul>
+    `
+  },
+
+    {
+    id: "pm-modi-four-nation-tour-december-2026-diplomatic-offensive",
+    title: "PM Modi Embarks on Four-Nation Tour: Canada Calls India 'Trusted Partner'",
+    subtitle: "Prime Minister Narendra Modi began an eight-day diplomatic tour on December 10, 2026, visiting Czech Republic, Canada, United States, and Belgium to strengthen strategic partnerships.",
+    category: "World",
+    catClass: "world",
+    author: "ClarixNews World Desk",
+    authorRole: "International Relations & Diplomacy",
+    authorInitials: "CN",
+    date: "December 10, 2026",
+    readTime: "7 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?w=1400&q=85&fit=crop",
+    tags: ["Narendra Modi", "India", "Diplomacy", "Canada", "US", "Belgium"],
+    content: `
+        <p>Indian Prime Minister Narendra Modi embarked on a significant four-nation diplomatic tour on December 10, 2026, beginning with the Czech Republic and continuing to Canada, the United States, and Belgium over eight days.</p>
+
+        <div class="verdict-box">
+            <div class="verdict-title">Tour Overview</div>
+            <div class="verdict-item"><span class="verdict-badge">Duration</span><span>Eight days (December 10-17, 2026)</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Countries</span><span>Czech Republic, Canada, United States, Belgium</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Focus</span><span>Trade, defense, technology partnerships</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Key Theme</span><span>Strengthening India's global partnerships</span></div>
+        </div>
+
+        <h2>Tour Itinerary</h2>
+        
+        <h3>Czech Republic: First Stop</h3>
+        <p>PM Modi's tour began in Prague, where he is expected to:</p>
+        <ul>
+            <li>Meet with Czech leadership to discuss bilateral trade</li>
+            <li>Explore defense cooperation opportunities</li>
+            <li>Discuss India-EU relations and strategic alignment</li>
+            <li>Promote Indian investments in Central Europe</li>
+        </ul>
+
+        <h3>Canada: 'Trusted Partner' Declaration</h3>
+        <p>The Canadian government has already signaled strong enthusiasm for PM Modi's visit, with official statements describing India as a "trusted partner." Key agenda items include:</p>
+        
+        <h4>Trade and Economic Cooperation</h4>
+        <ul>
+            <li>Negotiations on comprehensive trade agreement</li>
+            <li>Energy cooperation including LNG exports</li>
+            <li>Technology partnerships and innovation collaboration</li>
+            <li>Agricultural trade expansion</li>
+        </ul>
+
+        <h4>Strategic Partnership</h4>
+        <ul>
+            <li>Defense cooperation and joint military exercises</li>
+            <li>Indo-Pacific security coordination</li>
+            <li>Counter-terrorism intelligence sharing</li>
+            <li>Cybersecurity collaboration</li>
+        </ul>
+
+        <h3>United States: Strategic Alignment</h3>
+        <p>The US leg of the tour is expected to focus on:</p>
+        <ul>
+            <li><strong>Technology:</strong> Semiconductor manufacturing, AI cooperation, space exploration</li>
+            <li><strong>Defense:</strong> Joint military exercises, defense technology transfer</li>
+            <li><strong>Trade:</strong> Reducing trade barriers, promoting Indian exports</li>
+            <li><strong>Climate:</strong> Clean energy partnerships, climate finance</li>
+        </ul>
+
+        <h3>Belgium: EU Gateway</h3>
+        <p>The final stop in Belgium will emphasize:</p>
+        <ul>
+            <li>India-European Union trade negotiations</li>
+            <li>Brussels as gateway to European markets</li>
+            <li>NATO and European security discussions</li>
+            <li>Diamond trade and financial services cooperation</li>
+        </ul>
+
+        <h2>Strategic Context</h2>
+        <p>PM Modi's tour comes at a critical time for Indian diplomacy:</p>
+        
+        <h3>Geopolitical Positioning</h3>
+        <ul>
+            <li>Balancing relations with West while maintaining ties with Russia</li>
+            <li>Countering Chinese influence in Indo-Pacific region</li>
+            <li>Positioning India as alternative manufacturing hub</li>
+            <li>Strengthening multilateral partnerships</li>
+        </ul>
+
+        <h3>Economic Objectives</h3>
+        <ul>
+            <li>Attracting foreign direct investment to India</li>
+            <li>Promoting "Make in India" initiative globally</li>
+            <li>Expanding market access for Indian goods and services</li>
+            <li>Securing energy supplies and technology transfers</li>
+        </ul>
+
+        <h2>Expected Outcomes</h2>
+        <p>Analysts anticipate several concrete deliverables:</p>
+        <ul>
+            <li><strong>Trade agreements:</strong> Progress on comprehensive economic partnerships</li>
+            <li><strong>Defense deals:</strong> Military equipment purchases and joint production</li>
+            <li><strong>Technology partnerships:</strong> Semiconductor, AI, and space cooperation</li>
+            <li><strong>Investment commitments:</strong> Foreign companies announcing India investments</li>
+        </ul>
+
+        <h2>Regional Implications</h2>
+        <p>PM Modi's diplomatic offensive has implications for South Asia:</p>
+        <ul>
+            <li><strong>Pakistan:</strong> India's strengthened global partnerships affect regional balance</li>
+            <li><strong>China:</strong> India's Western alignment counters Chinese influence</li>
+            <li><strong>Bangladesh:</strong> India's economic growth creates regional opportunities</li>
+            <li><strong>Sri Lanka:</strong> India's partnerships offer alternative to Chinese debt</li>
+        </ul>
+
+        <h2>ClarixNews Analysis</h2>
+        <p>PM Modi's four-nation tour represents India's most ambitious diplomatic push of 2026. The selection of countries reflects India's multi-vector foreign policy and desire to strengthen partnerships across different regions. Canada's early "trusted partner" declaration sets a positive tone. For Pakistan and the broader region, India's strengthened global partnerships will inevitably affect regional dynamics and power calculations.</p>
+
+        <h2>Sources</h2>
+        <ul>
+            <li><a href="https://www.thehindu.com" target="_blank" rel="noopener">The Hindu - PM Modi four-nation tour LIVE updates</a></li>
+            <li><a href="https://indianexpress.com" target="_blank" rel="noopener">Indian Express - India News Live Updates</a></li>
+        </ul>
+    `
+  },
+
+    {
+    id: "supreme-court-third-country-deportations-dhs-v-dvd-december-2026",
+    title: "Supreme Court Hears Landmark Deportation Case: Can US Send People to Countries They've Never Visited?",
+    subtitle: "The Supreme Court heard arguments on December 9 in DHS v. D.V.D., a case that could allow the government to deport immigrants to countries with which they have no connection.",
+    category: "World",
+    catClass: "world",
+    author: "ClarixNews Legal Desk",
+    authorRole: "US Law & Immigration",
+    authorInitials: "CN",
+    date: "December 10, 2026",
+    readTime: "8 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1400&q=85&fit=crop",
+    tags: ["Supreme Court", "Deportation", "Immigration", "DHS v DVD", "Third Country Removals"],
+    content: `
+        <p>The United States Supreme Court heard oral arguments on December 9, 2026, in Department of Homeland Security v. D.V.D., a case that will determine whether the federal government can deport immigrants to countries with which they have no connection.</p>
+
+        <div class="verdict-box">
+            <div class="verdict-title">Key Facts</div>
+            <div class="verdict-item"><span class="verdict-badge">Case</span><span>DHS v. D.V.D. (2026)</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Date</span><span>Oral arguments December 9, 2026</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Issue</span><span>Can US deport people to countries they've never been to?</span></div>
+            <div class="verdict-item"><span class="verdict-badge">Impact</span><span>Affects thousands of immigration detainees</span></div>
+        </div>
+
+        <h2>What Is a Third-Country Deportation?</h2>
+        <p>Under current immigration law, the government typically deports people to their country of origin or citizenship. However, the Trump administration has been exploring "third-country removals" — deporting people to countries where they have never lived, have no family, and may face persecution.</p>
+        
+        <p>For example, a Mexican national could theoretically be deported to Rwanda, or a Chinese citizen could be sent to El Salvador, even if they have no connection to those countries.</p>
+
+        <h2>The Case: DHS v. D.V.D.</h2>
+        <p>The case involves multiple immigration detainees who were ordered removed to countries with which they have no meaningful connection. Key facts include:</p>
+        <ul>
+            <li>Some detainees were born in countries they left as infants</li>
+            <li>Others have family only in the United States</li>
+            <li>Several face documented risks of persecution in proposed destination countries</li>
+            <li>Lower courts issued injunctions blocking the deportations</li>
+        </ul>
+
+        <h2>Legal Arguments</h2>
+        
+        <h3>Government's Position</h3>
+        <p>The Department of Homeland Security argues:</p>
+        <ul>
+            <li>Immigration law grants broad discretion in removal decisions</li>
+            <li>Courts should defer to executive branch immigration expertise</li>
+            <li>Diplomatic agreements with receiving countries provide adequate protections</li>
+            <li>Judicial review of individual deportation decisions is limited</li>
+        </ul>
+
+        <h3>Respondents' Position</h3>
+        <p>Immigration advocates and detainees argue:</p>
+        <ul>
+            <li>Deportation to unfamiliar countries violates statutory protections</li>
+            <li>Risk of torture or persecution must be individually assessed</li>
+            <li>Constitutional due process requires meaningful judicial review</li>
+            <li>International law prohibits refoulement (return to persecution)</li>
+        </ul>
+
+        <h2>Human Rights Concerns</h2>
+        <p>Human Rights Watch and other organizations have condemned the policy, warning that:</p>
+        <ul>
+            <li>Deportees may face persecution, torture, or death in third countries</li>
+            <li>People cannot prepare for life in countries they've never visited</li>
+            <li>Language barriers and lack of support networks create severe hardship</li>
+            <li>The policy effectively exiles people rather than deporting them</li>
+        </ul>
+
+        <h2>International Law Implications</h2>
+        <p>The case raises questions about compliance with:</p>
+        <ul>
+            <li><strong>Convention Against Torture:</strong> Prohibits returning people to countries where they face torture</li>
+            <li><strong>Refugee Convention:</strong> Protects against refoulement to persecution</li>
+            <li><strong>International human rights law:</strong> Guarantees due process and family unity</li>
+        </ul>
+
+        <h2>What Happens Next?</h2>
+        <p>The Supreme Court typically issues decisions within 3-6 months of oral arguments. The ruling will determine:</p>
+        <ul>
+            <li>Whether the government can proceed with third-country removals</li>
+            <li>What procedural protections detainees must receive</li>
+            <li>The scope of judicial review in deportation cases</li>
+            <li>Whether international law obligations constrain US immigration policy</li>
+        </ul>
+
+        <h2>ClarixNews Analysis</h2>
+        <p>This case represents a fundamental test of American values and legal principles. The ability to deport people to countries they've never visited transforms deportation from a return to one's homeland into a form of exile. The Supreme Court's decision will have profound implications for immigration enforcement, human rights, and the rule of law. If the government prevails, it could set a precedent allowing removal to virtually any country willing to accept a deportee, regardless of the individual's connections or safety concerns.</p>
+
+        <h2>Sources</h2>
+        <ul>
+            <li><a href="https://www.scotusblog.com" target="_blank" rel="noopener">SCOTUSblog - Supreme Court coverage</a></li>
+            <li><a href="https://www.hrw.org" target="_blank" rel="noopener">Human Rights Watch - Immigration advocacy</a></li>
+            <li><a href="https://www.supremecourt.gov" target="_blank" rel="noopener">US Supreme Court - Official docket</a></li>
+        </ul>
+    `
+  },
+
+    {
     id: "us-government-shutdown-december-12-deadline-2026",
     title: "Congress Races to Avert Christmas Shutdown: 29% Odds of Government Closure by December 12",
     subtitle: "US lawmakers are scrambling to pass a continuing resolution before the December 11 funding deadline, but competing Republican spending plans and Trump threats complicate negotiations. Prediction markets give a 29% chance of shutdown.",
