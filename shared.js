@@ -169,48 +169,7 @@ async function initWeather() {
   }
 }
 
-// ── COMMENTS ──
-function initComments() {
-  const form = document.getElementById('commentForm');
-  const list = document.getElementById('commentList');
-  if (!form || !list) return;
-
-  const stored = JSON.parse(localStorage.getItem('cn_comments') || '[]');
-  renderComments(stored, list);
-
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const name = document.getElementById('commentName').value.trim();
-    const text = document.getElementById('commentText').value.trim();
-    if (!name || !text) return;
-
-    const comments = JSON.parse(localStorage.getItem('cn_comments') || '[]');
-    const newComment = { name, text, time: new Date().toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' }) };
-    comments.unshift(newComment);
-    localStorage.setItem('cn_comments', JSON.stringify(comments.slice(0, 50)));
-    renderComments(comments, list);
-    form.reset();
-  });
-}
-
-function renderComments(comments, list) {
-  if (comments.length === 0) {
-    list.innerHTML = '<div style="padding:20px;text-align:center;color:var(--text-3);font-size:13px;">No comments yet. Be the first to share your thoughts!</div>';
-    return;
-  }
-  list.innerHTML = comments.map(c => `
-    <div class="comment-item">
-      <div class="comment-avatar">${c.name[0].toUpperCase()}</div>
-      <div class="comment-body">
-        <div class="comment-header">
-          <span class="comment-name">${c.name}</span>
-          <span class="comment-time">${c.time}</span>
-        </div>
-        <div class="comment-text">${c.text}</div>
-      </div>
-    </div>
-  `).join('');
-}
+// Comments are currently disabled; article feedback is handled through the Contact page.
 
 // ── SOCIAL SHARE ──
 function share(platform) {
@@ -268,7 +227,6 @@ document.addEventListener('DOMContentLoaded', () => {
   setActiveNav();
   initSearch();
   initWeather();
-  initComments();
 });
 
 /* CLARIXNEWS VISITOR TRACKER v6 — Edge Function based */
