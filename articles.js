@@ -4920,23 +4920,6 @@ const ARTICLES = [
 },
 
   {
-  id: "global-ai-safety-treaty-signed-un-2026",
-  title: "Historic Milestone: 50 Nations Sign First-Ever Global AI Safety and Regulation Treaty",
-  subtitle: "At the UN Summit in Geneva, world leaders agree on binding frameworks for artificial intelligence development, marking the end of the 'wild west' era of tech innovation.",
-  category: "Technology",
-  catClass: "tech",
-  author: "Sarah Chen",
-  authorRole: "Senior Tech Correspondent",
-  authorInitials: "SC",
-  date: "August 15, 2026",
-  readTime: "8 min read",
-  views: "0",
-  image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1400&q=80&fit=crop",
-  tags: ["AI Regulation", "UN Summit", "Artificial Intelligence", "Tech Policy", "Global Treaty", "Technology News"],
-  content: `<p>In a landmark moment for the future of technology, representatives from 50 nations have officially signed the Global AI Safety and Regulation Treaty at the United Nations headquarters in Geneva. The agreement establishes the first legally binding international framework for the development, deployment, and auditing of advanced artificial intelligence systems.</p><blockquote>"Today, we choose humanity over unchecked automation. This treaty ensures that AI serves as a tool for global prosperity, not a weapon of mass disruption." — UN Secretary-General, Geneva Summit 2026</blockquote><h2>Key Provisions of the Treaty</h2><p>The treaty mandates strict transparency requirements for AI models exceeding a certain computational threshold. Companies must now conduct independent, third-party safety audits before releasing powerful AI systems. Furthermore, a new international body, the Global AI Oversight Commission (GAIOC), has been established to monitor compliance and investigate cross-border AI-related incidents.</p><h2>Industry Reaction</h2><p>While some tech giants initially expressed concerns over compliance costs, the overwhelming response has been one of cautious optimism. Industry leaders acknowledge that clear, unified global rules are preferable to a fragmented patchwork of conflicting national regulations. "This provides the certainty we need to invest responsibly in the next generation of AI," noted the CEO of a major Silicon Valley firm.</p><a href="#" class="read-more">Read ClarixNews Full Analysis on the economic impact of this treaty.</a>`
-},
-
-  {
   id: "pakistan-saudi-turkey-trilateral-defense-pact-2026",
   title: "New Axis of Security: Pakistan, Saudi Arabia and Türkiye Set to Sign Historic Trilateral Defense Pact",
   subtitle: "PM Shehbaz Sharif lands in Jeddah as President Erdogan prepares to join a landmark three-way summit — a defense framework that could redraw the security map from the Gulf to South Asia, and trigger quiet anxiety in New Delhi, Tehran and Washington alike.",
