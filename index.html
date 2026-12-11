@@ -308,28 +308,6 @@
 })();
 </script>
 <script>
-/* ═══ NEWSLETTER → FORMSPREE (single listener — koi duplicate nahi) ═══ */
-(function(){
-  var FORM_ID='xgaaveqw';
-  var form=document.getElementById('newsletterForm'),input=document.getElementById('newsletterEmail'),msg=document.getElementById('newsletterMessage');
-  if(!form||!input||!msg)return;
-  form.addEventListener('submit',async function(e){
-    e.preventDefault();
-    var email=(input.value||'').trim();
-    msg.style.color='var(--text-3)';
-    if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.style.color='#ef4444';msg.textContent='Please enter a valid email address.';input.focus();return;}
-    var btn=form.querySelector('button'),old=btn.textContent;
-    btn.textContent='Subscribing…';btn.disabled=true;
-    try{
-      var r=await fetch('https://formspree.io/f/'+FORM_ID,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:email,source:'clarixnews-homepage',page:location.pathname})});
-      if(r.ok){msg.style.color='#22c55e';msg.textContent="✅ You're in! Your first Morning Brief lands tomorrow at 8 AM.";form.reset();}
-      else throw new Error('fail');
-    }catch(err){msg.style.color='#ef4444';msg.textContent='Something went wrong — please try again.';}
-    btn.textContent=old;btn.disabled=false;
-  });
-})();
-</script>
-<script>
 /* ═══ REVEAL ON SCROLL ═══ */
 (function(){var t=document.querySelectorAll('.reveal');if(window.IntersectionObserver){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:0.08});t.forEach(function(el){io.observe(el);});}else{t.forEach(function(el){el.classList.add('in');});}})();
 </script>
