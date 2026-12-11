@@ -5094,23 +5094,6 @@ const ARTICLES = [
 },
 
   {
-  id: "fda-approves-gene-therapy-alzheimers-2026",
-  title: "FDA Approves First-Ever Gene Therapy That Reverses Alzheimer's Progression",
-  subtitle: "A revolutionary single-dose treatment has shown a 75% improvement in cognitive function in Phase 3 trials, offering new hope to millions of families worldwide.",
-  category: "World",
-  catClass: "world",
-  author: "Dr. Sarah Lin",
-  authorRole: "Health & Science Correspondent",
-  authorInitials: "SL",
-  date: "July 19, 2026",
-  readTime: "9 min read",
-  views: "0",
-  image: "https://images.unsplash.com/photo-1579154204601-01588f351e67?w=1400&q=80&fit=crop",
-  tags: ["Alzheimer's", "Gene Therapy", "FDA Approval", "Medical Breakthrough", "Health", "Neuroscience", "Science News"],
-  content: `<p>In a medical breakthrough that will redefine the treatment of neurodegenerative diseases, the U.S. Food and Drug Administration (FDA) has granted accelerated approval to a novel gene therapy that not only halts but reverses the progression of early-stage Alzheimer's disease. The treatment, developed by a consortium of leading neuroscientific institutes, works by delivering a modified virus that targets and repairs the specific genetic mutations responsible for amyloid plaque buildup in the brain.</p><blockquote>"We are witnessing the transition of Alzheimer's from a terminal diagnosis to a treatable condition. This is the dawn of a new era in neurology." — Dr. Michael F. Fox, Lead Clinical Researcher</blockquote><h2>The Science Behind the Breakthrough</h2><p>The therapy, administered as a single intravenous infusion, uses CRISPR-Cas9 gene-editing technology to precisely target the APOE4 gene variant — the strongest genetic risk factor for Alzheimer's. In Phase 3 trials involving 1,200 participants, 75% of patients showed significant cognitive improvement within six months, with some regaining abilities they had lost for years.</p><h2>What This Means for Patients</h2><p>While the $2.5 million price tag per dose presents significant healthcare system challenges, the long-term economic and human benefits are undeniable. This approval will trigger a massive shift in neurological research, with competing therapies already in late-stage trials. For the 55 million people worldwide living with Alzheimer's, this represents the first real hope for meaningful treatment.</p><h2>ClarixNews Analysis</h2><p>This approval isn't just a medical milestone — it's a societal one. Alzheimer's has long been a silent epidemic, devastating families and straining healthcare systems. The ability to reverse its progression changes everything. While challenges remain in making this treatment accessible, the door is now open for a future where neurodegenerative diseases are no longer death sentences.</p>`
-},
-
-  {
   id: "sec-approves-bitcoin-etf-wall-street-2026",
   title: "SEC Finally Approves Spot Bitcoin ETF After 12-Year Wait",
   subtitle: "In a historic decision, the U.S. Securities and Exchange Commission approves the first spot Bitcoin ETF, triggering an immediate $20 billion surge in the cryptocurrency market and mainstream adoption.",
@@ -5261,23 +5244,6 @@ const ARTICLES = [
   image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1400&q=80&fit=crop",
   tags: ["EU AI Act", "Artificial Intelligence", "Tech Regulation", "GDPR", "Meta", "Google", "OpenAI", "Technology News"],
   content: `<p>The digital landscape has fundamentally shifted. As of July 17, 2026, the European Union's landmark AI Act is now fully enforceable, marking the end of the 'wild west' era of artificial intelligence development. The legislation, the first of its kind globally, categorizes AI systems by risk levels and imposes strict transparency, accountability, and safety mandates.</p><blockquote>"This is not about stifling innovation; it is about ensuring that innovation serves humanity, respects fundamental rights, and operates within the bounds of democratic values." — EU Commissioner for Digital Affairs</blockquote><h2>The Cost of Non-Compliance</h2><p>For 'high-risk' AI applications—such as those used in hiring, law enforcement, and critical infrastructure—companies must now conduct rigorous conformity assessments. Violations can result in fines of up to 7% of a company's global annual turnover, a figure that could amount to tens of billions of dollars for tech giants.</p><h2>ClarixNews Analysis</h2><p>The EU has once again set the global standard for digital regulation, much like it did with GDPR. While US and Asian tech firms may initially complain about the bureaucratic burden, this framework will likely become the de facto global standard, forcing a necessary and long-overdue cleanup of algorithmic bias and data privacy violations.</p>`
-},
-
-  {
-  id: "fda-approves-groundbreaking-alzheimers-gene-therapy-2026",
-  title: "FDA Approves Groundbreaking Gene Therapy That Reverses Early-Stage Alzheimer's",
-  subtitle: "A revolutionary single-dose treatment has shown a 75% improvement in cognitive function in Phase 3 trials, offering new hope to millions of families worldwide.",
-  category: "World",
-  catClass: "world",
-  author: "Dr. Sarah Lin",
-  authorRole: "Health & Science Correspondent",
-  authorInitials: "SL",
-  date: "July 16, 2026",
-  readTime: "7 min read",
-  views: "0",
-  image: "https://images.unsplash.com/photo-1579154204601-01588f351e67?w=1400&q=80&fit=crop",
-  tags: ["Alzheimer's", "Gene Therapy", "FDA Approval", "Medical Breakthrough", "Health", "Neuroscience"],
-  content: `<p>In a monumental victory for modern medicine, the US Food and Drug Administration (FDA) has granted accelerated approval to a novel gene therapy that successfully reverses cognitive decline in early-stage Alzheimer's patients. The treatment, developed by a consortium of leading neuroscientific institutes, works by repairing the specific genetic mutations responsible for amyloid plaque buildup in the brain.</p><blockquote>"We are witnessing the transition of Alzheimer's from a terminal diagnosis to a treatable condition. This is the dawn of a new era in neurology." — Lead Clinical Researcher</blockquote><h2>ClarixNews Analysis</h2><p>While the $2 million price tag per dose presents significant healthcare system challenges, the long-term economic and human benefits are undeniable. This approval will trigger a massive shift in neurological research, with competing therapies already in late-stage trials, promising to make this life-changing treatment more accessible within the next five years.</p>`
 },
 
   {
