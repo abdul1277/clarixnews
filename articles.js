@@ -3208,7 +3208,7 @@ const ARTICLES = [
     <p>If the retinal trials clear safety, the pipeline is long: optogenetic pacing for cardiac arrhythmia, light-controlled dopamine circuits for Parkinson's, and peripheral nerve targets for chronic pain. The algae protein that rewired neuroscience may yet rewrite clinical medicine — one careful trial at a time.</p>
 
     <h2>Related Coverage</h2>
-    <p>Gene therapy is having a year: read our report on the <a href="article.html?id=fda-approves-gene-therapy-alzheimers-2026">FDA's first Alzheimer's gene therapy approval</a> and the <a href="article.html?id=nobel-peace-prize-2026-navi-pillay">2026 Nobel season roundup</a>.</p>
+    <p>Gene therapy is having a year: read our report on the <a href="article.html?id=optogenetics-nobel-2026-first-human-trials-blindness">optogenetics research and emerging clinical trials</a> and the <a href="article.html?id=nobel-peace-prize-2026-navi-pillay">2026 Nobel season roundup</a>.</p>
   `
 },
 
@@ -3393,7 +3393,7 @@ const ARTICLES = [
     <p>The Coxon episode did not create the FRONTIER Act, but it changed its velocity: a viral insider warning plus an alignment lead's on-record >10% extinction estimate gave legislators political cover to regulate an industry previously considered untouchable. Whether the bill survives election-year politics is open — but the Overton window on AI regulation has visibly moved.</p>
 
     <h2>Related Coverage</h2>
-    <p>Read the original exclusive: <a href="article.html?id=anthropic-researcher-jacob-coxon-resigns-ai-warning-2026">Anthropic Researcher Quits With Viral Warning</a>, our one-month follow-up <a href="article.html?id=anthropic-coxon-warning-one-month-later-frontier-act-momentum-2026">What Changed After the Warning</a>, and the <a href="article.html?id=global-ai-safety-treaty-signed-un-2026">Geneva Accord</a> report.</p>
+    <p>Read the original exclusive: <a href="article.html?id=anthropic-researcher-jacob-coxon-resigns-ai-warning-2026">Anthropic Researcher Quits With Viral Warning</a>, our one-month follow-up <a href="article.html?id=anthropic-coxon-warning-one-month-later-frontier-act-momentum-2026">What Changed After the Warning</a>, and the <a href="article.html?id=ai-regulation-self-regulation-eu-ai-act-global-debate-2026">UN AI governance discussions</a> report.</p>
   `
 },
 
@@ -3464,7 +3464,7 @@ const ARTICLES = [
     <p>Isaias is the eighth named storm of an above-average season. Scientists repeatedly note that warmer sea-surface temperatures increase both rapid intensification events and rainfall totals — Isaias dropped up to 18 inches in some locations. The UN's ongoing climate finance negotiations in Nairobi have cited the storm as a case study in loss-and-damage funding.</p>
 
     <h2>Related Coverage</h2>
-    <p>Read our coverage of the <a href="article.html?id=un-climate-summit-carbon-tax-breakthrough-2026">UN Global Carbon Tax Framework</a> and Europe's own climate emergency declared in <a href="article.html?id=europe-record-heatwave-climate-crisis-2026">this summer's record heatwave</a>.</p>
+    <p>Read our coverage of the <a href="article.html?id=un-climate-summit-carbon-tax-breakthrough-2026">UN Global Carbon Tax Framework</a> and Europe's own climate emergency declared in <a href="article.html?id=europe-heatwave-climate-emergency-declaration-2026">the European heatwave and climate response</a>.</p>
   `
 },
 
@@ -3906,7 +3906,7 @@ const ARTICLES = [
     <p>A month on, the story has matured from viral alarm to institutional debate: congressional markups, alignment budgets, pacing diplomacy. That is exactly what Coxon asked for. Whether it's enough depends on whether policy moves at the speed of the capability curve — which, per Anthropic's own numbers, doubles every four months.</p>
 
     <h2>Related Coverage</h2>
-    <p>Read the original story: <a href="article.html?id=anthropic-researcher-jacob-coxon-resigns-ai-warning-2026">Anthropic Researcher Quits With Viral Warning</a>, plus our <a href="article.html?id=global-ai-safety-treaty-signed-un-2026">Global AI Safety Treaty</a> report and <a href="article.html?id=ai-comparison-2026">2026 AI comparison</a>.</p>
+    <p>Read the original story: <a href="article.html?id=anthropic-researcher-jacob-coxon-resigns-ai-warning-2026">Anthropic Researcher Quits With Viral Warning</a>, plus our <a href="article.html?id=ai-regulation-self-regulation-eu-ai-act-global-debate-2026">global AI governance debate</a> report and <a href="article.html?id=ai-comparison-2026">2026 AI comparison</a>.</p>
   `
 },
 
@@ -4233,7 +4233,7 @@ const ARTICLES = [
     <p>Pillay becomes the first South African woman to receive the Nobel Peace Prize and only the second African woman after Wangari Maathai (2004). Her win is seen as recognition of the Global South's contributions to international human rights law.</p>
 
     <h2>Related Coverage</h2>
-    <p>For more on global justice, see our coverage of <a href="article.html?id=global-ai-safety-treaty-signed-un-2026">the Global AI Safety Treaty</a> and our analysis of <a href="article.html?id=pope-leo-xiv-lung-surgery-cancer-recovery-october-2026">Pope Leo XIV's recent surgery</a>.</p>
+    <p>For more on global justice, see our coverage of <a href="article.html?id=ai-regulation-self-regulation-eu-ai-act-global-debate-2026">global AI governance discussions</a> and our analysis of <a href="article.html?id=pope-leo-xiv-lung-surgery-cancer-recovery-october-2026">Pope Leo XIV's recent surgery</a>.</p>
   `
 },
 
