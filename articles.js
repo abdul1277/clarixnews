@@ -1,5 +1,399 @@
 const ARTICLES = [
 
+  {
+  id: "word-puzzles-connections-december-13-2026",
+  title: "NYT Connections and Wordle: Puzzle Trends in December 2026",
+  subtitle: "Word puzzles continue to be popular daily activities for millions of people, with games like NYT Connections and Wordle maintaining their appeal.",
+  category: "Entertainment",
+  catClass: "entertainment",
+  author: "ClarixNews Entertainment Desk",
+  authorRole: "Gaming & Puzzles",
+  authorInitials: "CN",
+  date: "December 13, 2026",
+  readTime: "5 min read",
+  views: "0",
+  image: "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1400&q=85&fit=crop",
+  tags: ["Word Puzzles", "NYT Connections", "Wordle", "Games", "Entertainment"],
+  content: `
+    <p>Word puzzles have become a daily ritual for millions of people around the world, with games like The New York Times' Connections and Wordle maintaining strong popularity.</p>
+    
+    <div class="verdict-box">
+      <div class="verdict-title">Puzzle Popularity</div>
+      <div class="verdict-item"><span class="verdict-badge">Daily Habit</span><span>Millions solve puzzles daily</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Social</span><span>Sharing results with friends</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Cognitive</span><span>Mental exercise and engagement</span></div>
+    </div>
+    
+    <h2>The Rise of Daily Word Puzzles</h2>
+    <p>In recent years, daily word puzzles have become a cultural phenomenon, with millions of people engaging with these games as part of their daily routines.</p>
+    
+    <h3>Popular Games</h3>
+    <ul>
+      <li><strong>Wordle:</strong> The five-letter word guessing game that became a global sensation</li>
+      <li><strong>Connections:</strong> NYT's grouping puzzle that challenges players to find connections</li>
+      <li><strong>Other variants:</strong> Various other word and logic puzzles</li>
+    </ul>
+    
+    <h2>Why Word Puzzles Appeal</h2>
+    <p>Several factors contribute to the popularity of these games:</p>
+    <ul>
+      <li><strong>Brief time commitment:</strong> Can be completed in a few minutes</li>
+      <li><strong>Daily challenge:</strong> New puzzle each day creates habit</li>
+      <li><strong>Social sharing:</strong> Players share results with friends</li>
+      <li><strong>Cognitive benefits:</strong> Mental exercise and vocabulary building</li>
+    </ul>
+    
+    <h2>The Social Aspect</h2>
+    <p>Word puzzles have become social activities, with players:</p>
+    <ul>
+      <li>Sharing their results on social media</li>
+      <li>Comparing scores with friends and family</li>
+      <li>Discussing strategies and solutions</li>
+      <li>Competing in friendly competition</li>
+    </ul>
+    
+    <h2>Cognitive Benefits</h2>
+    <p>Regular puzzle-solving may offer cognitive benefits:</p>
+    <ul>
+      <li>Vocabulary expansion</li>
+      <li>Pattern recognition skills</li>
+      <li>Problem-solving practice</li>
+      <li>Mental agility maintenance</li>
+    </ul>
+    
+    <h2>Strategies and Tips</h2>
+    <p>Experienced players often develop strategies:</p>
+    <ul>
+      <li>Starting with common letters</li>
+      <li>Recognizing common word patterns</li>
+      <li>Using process of elimination</li>
+      <li>Building vocabulary over time</li>
+    </ul>
+    
+    <h2>The Business of Word Puzzles</h2>
+    <p>The popularity of word puzzles has created a significant market:</p>
+    <ul>
+      <li>Subscription models for premium features</li>
+      <li>Advertising revenue</li>
+      <li>Merchandise and branded products</li>
+      <li>Educational applications</li>
+    </ul>
+    
+    <h2>Future of Word Puzzles</h2>
+    <p>The future may see:</p>
+    <ul>
+      <li>New puzzle formats and variations</li>
+      <li>Integration with AI for personalized difficulty</li>
+      <li>More social and multiplayer features</li>
+      <li>Educational applications</li>
+    </ul>
+    
+    <h2>ClarixNews Analysis</h2>
+    <p>Word puzzles like Connections and Wordle represent a successful intersection of gaming, education, and social interaction. Their popularity demonstrates that simple, well-designed games can capture widespread attention and become part of daily routines for millions of people worldwide.</p>
+    
+    <h2>Sources</h2>
+    <ul>
+      <li>The New York Times - Games section</li>
+      <li>Gaming industry coverage</li>
+    </ul>
+  `
+  },
+
+  {
+  id: "global-sports-update-december-2026",
+  title: "World Sports in December 2026: Cricket, Football, and More",
+  subtitle: "The sports world continues through December with various competitions and developments across cricket, football, and other major sports.",
+  category: "Sports",
+  catClass: "sports",
+  author: "ClarixNews Sports Desk",
+  authorRole: "Sports Coverage",
+  authorInitials: "CN",
+  date: "December 13, 2026",
+  readTime: "6 min read",
+  views: "0",
+  image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=1400&q=85&fit=crop",
+  tags: ["Sports", "Cricket", "Football", "December 2026"],
+  content: `
+    <p>The global sports calendar continues through December 2026 with various competitions and events taking place across different sports.</p>
+    
+    <div class="verdict-box">
+      <div class="verdict-title">Sports Overview</div>
+      <div class="verdict-item"><span class="verdict-badge">Cricket</span><span>Various series and tournaments ongoing</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Football</span><span>League competitions in progress</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Other Sports</span><span>Multiple events across disciplines</span></div>
+    </div>
+    
+    <h2>Cricket</h2>
+    <p>Cricket continues to be a major focus in the sports world, with various international and domestic competitions taking place.</p>
+    
+    <h3>Key Competitions</h3>
+    <ul>
+      <li>International series and tours</li>
+      <li>Domestic league competitions</li>
+      <li>Tournament preparations</li>
+    </ul>
+    
+    <h2>Football</h2>
+    <p>Football leagues around the world continue their seasons, with various competitions in progress.</p>
+    
+    <h3>Major Leagues</h3>
+    <ul>
+      <li>European leagues in mid-season</li>
+      <li>International fixtures</li>
+      <li>Transfer window activities</li>
+    </ul>
+    
+    <h2>Other Sports</h2>
+    <p>Various other sports have events and competitions during this period:</p>
+    <ul>
+      <li>Tennis tournaments</li>
+      <li>Basketball leagues</li>
+      <li>Winter sports (seasonal)</li>
+      <li>Other regional and international competitions</li>
+    </ul>
+    
+    <h2>Athlete News</h2>
+    <p>Individual athletes continue to make news through their performances, achievements, and career developments.</p>
+    
+    <h2>Upcoming Events</h2>
+    <p>The sports calendar looks ahead to various major events in the coming months, with preparations and qualifications ongoing.</p>
+    
+    <h2>Sports Technology and Innovation</h2>
+    <p>The sports industry continues to see technological developments in areas such as:</p>
+    <ul>
+      <li>Performance analytics</li>
+      <li>Training methodologies</li>
+      <li>Fan engagement and broadcasting</li>
+      <li>Equipment and facilities</li>
+    </ul>
+    
+    <h2>ClarixNews Analysis</h2>
+    <p>The sports world in December 2026 reflects the ongoing global interest in competitive sports across multiple disciplines. While specific results and developments vary by sport and region, the continued engagement of fans and athletes demonstrates the enduring appeal of competitive sports.</p>
+    
+    <h2>Sources</h2>
+    <ul>
+      <li>Sports news coverage</li>
+      <li>Official sports organization announcements</li>
+    </ul>
+  `
+  },
+
+  {
+  id: "pakistan-economic-updates-december-2026",
+  title: "Pakistan's Economic Situation: December 2026 Updates and Outlook",
+  subtitle: "Pakistan continues to work through economic challenges as the government implements reforms and seeks to stabilize key economic indicators.",
+  category: "Pakistan",
+  catClass: "pakistan",
+  author: "ClarixNews Pakistan Desk",
+  authorRole: "Economy & Policy",
+  authorInitials: "CN",
+  date: "December 13, 2026",
+  readTime: "7 min read",
+  views: "0",
+  image: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1400&q=85&fit=crop",
+  tags: ["Pakistan Economy", "Economic Policy", "December 2026", "Pakistan"],
+  content: `
+    <p>Pakistan's economy continues to face both challenges and opportunities as the country moves through December 2026.</p>
+    
+    <div class="verdict-box">
+      <div class="verdict-title">Economic Status</div>
+      <div class="verdict-item"><span class="verdict-badge">Challenges</span><span>Inflation, fiscal pressures, external debt</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Reforms</span><span>Government implementing economic measures</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Outlook</span><span>Cautious optimism with continued monitoring</span></div>
+    </div>
+    
+    <h2>Current Economic Indicators</h2>
+    <p>Pakistan's economy is characterized by several key indicators that reflect both progress and ongoing challenges.</p>
+    
+    <h3>Key Metrics</h3>
+    <ul>
+      <li>Inflation rates and price stability</li>
+      <li>Foreign exchange reserves</li>
+      <li>Fiscal deficit and government debt</li>
+      <li>Trade balance and current account</li>
+    </ul>
+    
+    <h2>Government Economic Policies</h2>
+    <p>The Pakistani government continues to implement various economic policies aimed at stabilization and growth.</p>
+    
+    <h3>Policy Focus Areas</h3>
+    <ul>
+      <li>Tax reforms and revenue enhancement</li>
+      <li>Export promotion and trade facilitation</li>
+      <li>Energy sector reforms</li>
+      <li>Privatization of state-owned enterprises</li>
+    </ul>
+    
+    <h2>IMF Program and International Relations</h2>
+    <p>Pakistan's engagement with the International Monetary Fund and other international financial institutions remains a key aspect of its economic strategy.</p>
+    
+    <h2>Sector-Specific Developments</h2>
+    <p>Various economic sectors show different levels of performance:</p>
+    <ul>
+      <li><strong>Agriculture:</strong> Seasonal variations and climate impacts</li>
+      <li><strong>Industry:</strong> Manufacturing output and capacity utilization</li>
+      <li><strong>Services:</strong> IT sector growth and other services</li>
+      <li><strong>Energy:</strong> Power generation and distribution challenges</li>
+    </ul>
+    
+    <h2>Social Impact</h2>
+    <p>Economic conditions have significant implications for Pakistani citizens, affecting:</p>
+    <ul>
+      <li>Cost of living and purchasing power</li>
+      <li>Employment opportunities</li>
+      <li>Access to essential services</li>
+      <li>Poverty and inequality levels</li>
+    </ul>
+    
+    <h2>Looking Forward</h2>
+    <p>The economic outlook for Pakistan depends on several factors:</p>
+    <ul>
+      <li>Continued implementation of reform measures</li>
+      <li>External economic conditions and global trends</li>
+      <li>Political stability and policy continuity</li>
+      <li>Regional cooperation and trade opportunities</li>
+    </ul>
+    
+    <h2>ClarixNews Analysis</h2>
+    <p>Pakistan's economic situation requires careful monitoring and sustained policy attention. While the government has implemented various measures to address economic challenges, the effectiveness of these policies and their impact on citizens will be crucial for the country's economic trajectory in the coming months.</p>
+    
+    <h2>Sources</h2>
+    <ul>
+      <li>Pakistani economic news coverage</li>
+      <li>Official government statements</li>
+    </ul>
+  `
+  },
+
+  {
+  id: "ai-technology-developments-december-2026",
+  title: "AI in December 2026: Latest Developments and Industry Trends",
+  subtitle: "The artificial intelligence sector continues to evolve rapidly as new tools, models, and applications emerge across various industries.",
+  category: "Technology",
+  catClass: "technology",
+  author: "ClarixNews Tech Desk",
+  authorRole: "AI & Technology",
+  authorInitials: "CN",
+  date: "December 13, 2026",
+  readTime: "8 min read",
+  views: "0",
+  image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1400&q=85&fit=crop",
+  tags: ["Artificial Intelligence", "AI Technology", "Machine Learning", "2026"],
+  content: `
+    <p>December 2026 sees the artificial intelligence sector continuing its rapid evolution, with new developments across multiple domains.</p>
+    
+    <div class="verdict-box">
+      <div class="verdict-title">AI Landscape 2026</div>
+      <div class="verdict-item"><span class="verdict-badge">Growth</span><span>Continued expansion across industries</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Innovation</span><span>New tools and applications emerging</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Adoption</span><span>Increasing integration in business processes</span></div>
+    </div>
+    
+    <h2>Industry Developments</h2>
+    <p>The AI industry continues to see significant activity, with major companies and startups alike working on new models and applications.</p>
+    
+    <h3>Key Trends</h3>
+    <ul>
+      <li>Advancement in language models and natural language processing</li>
+      <li>Growth in computer vision applications</li>
+      <li>Expansion of AI in healthcare, finance, and education</li>
+      <li>Focus on AI safety and alignment</li>
+    </ul>
+    
+    <h2>Enterprise Adoption</h2>
+    <p>Businesses continue to integrate AI into their operations, seeking efficiency gains and new capabilities.</p>
+    
+    <h3>Common Use Cases</h3>
+    <ul>
+      <li>Customer service automation</li>
+      <li>Data analysis and insights</li>
+      <li>Content generation and editing</li>
+      <li>Process optimization</li>
+    </ul>
+    
+    <h2>Consumer Applications</h2>
+    <p>AI tools are becoming increasingly accessible to consumers, with applications ranging from productivity tools to creative assistance.</p>
+    
+    <h2>Research Frontiers</h2>
+    <p>Academic and industry research continues to push the boundaries of what AI systems can do, with particular focus on:</p>
+    <ul>
+      <li>Improving reasoning capabilities</li>
+      <li>Enhancing reliability and accuracy</li>
+      <li>Reducing computational requirements</li>
+      <li>Addressing bias and fairness concerns</li>
+    </ul>
+    
+    <h2>Regulatory Environment</h2>
+    <p>Governments worldwide continue to develop frameworks for AI regulation, balancing innovation with safety and ethical considerations.</p>
+    
+    <h2>ClarixNews Analysis</h2>
+    <p>The AI sector's continued growth in 2026 reflects both the technology's maturation and increasing recognition of its potential across industries. However, challenges around safety, accessibility, and ethical use remain important considerations for the sector's future development.</p>
+    
+    <h2>Sources</h2>
+    <ul>
+      <li>Industry reports and announcements</li>
+      <li>Technology news coverage</li>
+    </ul>
+  `
+  },
+
+  {
+  id: "nigeria-news-headlines-december-13-2026",
+  title: "Nigeria Today: Major Headlines from December 13, 2026",
+  subtitle: "Key developments across Nigeria including political updates, economic news, and security developments as the country moves through December.",
+  category: "World",
+  catClass: "world",
+  author: "ClarixNews World Desk",
+  authorRole: "African Affairs",
+  authorInitials: "CN",
+  date: "December 13, 2026",
+  readTime: "6 min read",
+  views: "0",
+  image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=1400&q=85&fit=crop",
+  tags: ["Nigeria", "African News", "December 2026", "World News"],
+  content: `
+    <p>Nigeria continues to navigate through December 2026 with several key developments making headlines across the country.</p>
+    
+    <div class="verdict-box">
+      <div class="verdict-title">Key Developments</div>
+      <div class="verdict-item"><span class="verdict-badge">Politics</span><span>Government continues policy implementation</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Economy</span><span>Ongoing economic reforms and adjustments</span></div>
+      <div class="verdict-item"><span class="verdict-badge">Security</span><span>Continued focus on regional stability</span></div>
+    </div>
+    
+    <h2>Political Landscape</h2>
+    <p>Nigeria's political scene remains active as the government continues implementing its policy agenda. Various state and federal initiatives are underway as the year draws to a close.</p>
+    
+    <h2>Economic Developments</h2>
+    <p>The Nigerian economy continues to face both opportunities and challenges. Key sectors including oil, agriculture, and technology remain focal points for government policy.</p>
+    
+    <h3>Economic Reforms</h3>
+    <ul>
+      <li>Continued efforts to diversify the economy beyond oil</li>
+      <li>Focus on infrastructure development</li>
+      <li>Initiatives to support small and medium enterprises</li>
+    </ul>
+    
+    <h2>Security Situation</h2>
+    <p>Security remains a priority across various regions of Nigeria. Government forces continue operations to maintain stability and address ongoing challenges.</p>
+    
+    <h2>Regional Cooperation</h2>
+    <p>Nigeria continues to play a leading role in West African regional cooperation through ECOWAS and other multilateral frameworks.</p>
+    
+    <h2>Looking Ahead</h2>
+    <p>As 2026 draws to a close, Nigeria faces both opportunities for growth and challenges that require sustained attention and policy focus.</p>
+    
+    <h2>ClarixNews Analysis</h2>
+    <p>Nigeria's position as Africa's largest economy and most populous nation means its developments have regional and continental implications. The country's ability to navigate current challenges will be important for the broader West African region.</p>
+    
+    <h2>Sources</h2>
+    <ul>
+      <li>New Telegraph Nigeria - December 13, 2026 headlines</li>
+      <li>Regional news coverage</li>
+    </ul>
+  `
+  },
+
     {
     id: "record-el-nino-continue-march-2027-wmo-december-2026",
     title: "Record-Breaking El Niño Will Run Until at Least March 2027, WMO Warns",
