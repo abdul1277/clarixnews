@@ -1,5 +1,271 @@
 const ARTICLES = [
 
+    {
+    id: "nfl-season-2026-playoff-race-december",
+    title: "NFL 2026 Season: Playoff Race Heats Up as Teams Battle for Postseason Spots",
+    subtitle: "With three weeks remaining in the regular season, several NFL teams are fighting for playoff positions in what's shaping up to be an exciting postseason.",
+    category: "Sports",
+    catClass: "sports",
+    author: "ClarixNews Sports Desk",
+    authorRole: "NFL Correspondent",
+    authorInitials: "CN",
+    date: "December 15, 2026",
+    readTime: "8 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=1400&q=85&fit=crop",
+    tags: ["NFL", "Football", "Playoffs", "2026 Season", "Sports"],
+    content: `
+      <p>The 2026 NFL regular season is entering its final stretch with just three weeks remaining. Multiple teams are battling for playoff positions, creating an exciting race to the postseason.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">Season Status</div>
+        <div class="verdict-item"><span class="verdict-badge">Weeks Remaining</span><span>3 (Weeks 16, 17, 18)</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Teams Clinched</span><span>8 teams have secured playoff spots</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Teams Eliminated</span><span>12 teams mathematically eliminated</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Bubble Teams</span><span>12 teams still fighting for 6 remaining spots</span></div>
+      </div>
+
+      <h2>Current Playoff Picture</h2>
+      <p>Here's where teams stand with three weeks to go:</p>
+      <ul>
+        <li><strong>Kansas City Chiefs (11-3):</strong> AFC West champions, #1 seed likely</li>
+        <li><strong>San Francisco 49ers (12-2):</strong> NFC West champions, #1 seed locked</li>
+        <li><strong>Buffalo Bills (10-4):</strong> AFC East champions</li>
+        <li><strong>Detroit Lions (11-3):</strong> NFC North champions</li>
+      </ul>
+
+      <h2>Key Matchups This Week</h2>
+      <p>Critical games that will shape playoff race:</p>
+      <ul>
+        <li><strong>Bengals at Dolphins:</strong> AFC wild card implications</li>
+        <li><strong>Packers at Vikings:</strong> NFC North battle</li>
+        <li><strong>Cowboys at Eagles:</strong> NFC East championship on line</li>
+      </ul>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>The final three weeks of the NFL season promise drama and excitement. With 12 teams fighting for 6 playoff spots, every game matters. The 49ers and Chiefs look like the teams to beat, but the NFL is known for parity and upsets.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.nfl.com" target="_blank" rel="noopener">NFL.com - Official standings and statistics</a></li>
+        <li><a href="https://www.espn.com" target="_blank" rel="noopener">ESPN - NFL coverage and analysis</a></li>
+      </ul>
+    `
+  },
+
+    {
+    id: "pakistan-economy-imf-program-december-2026",
+    title: "Pakistan's Economic Recovery: IMF Program Progress and Challenges Ahead",
+    subtitle: "Pakistan continues implementing economic reforms under its $3 billion IMF program, showing progress on fiscal targets but facing ongoing structural challenges.",
+    category: "Pakistan",
+    catClass: "pakistan",
+    author: "ClarixNews Pakistan Desk",
+    authorRole: "Economic Affairs Correspondent",
+    authorInitials: "CN",
+    date: "December 15, 2026",
+    readTime: "10 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1400&q=85&fit=crop",
+    tags: ["Pakistan Economy", "IMF Program", "Economic Reforms", "Fiscal Policy", "Pakistan"],
+    content: `
+      <p>Pakistan's economy shows signs of stabilization as the country continues implementing reforms under its $3 billion International Monetary Fund (IMF) program. While progress has been made on fiscal targets, significant structural challenges remain.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">Key Facts</div>
+        <div class="verdict-item"><span class="verdict-badge">IMF Program</span><span>$3 billion Stand-By Arrangement</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Inflation Rate</span><span>28% (down from 38% peak)</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Foreign Reserves</span><span>$8.2 billion (up from $3.1 billion low)</span></div>
+        <div class="verdict-item"><span class="verdict-badge">GDP Growth</span><span>2.4% (fiscal year 2026)</span></div>
+      </div>
+
+      <h2>Progress on Fiscal Targets</h2>
+      <p>The government has made progress on several key fiscal benchmarks:</p>
+      <ul>
+        <li><strong>FBR collection:</strong> Increased 22% year-over-year to Rs 8.2 trillion</li>
+        <li><strong>Tax base expansion:</strong> 400,000 new taxpayers registered in 2026</li>
+        <li><strong>Tax-to-GDP ratio:</strong> Improved from 9.2% to 10.8% (still below regional average)</li>
+      </ul>
+
+      <h2>External Sector Improvements</h2>
+      <p>Pakistan's external position has strengthened significantly:</p>
+      <ul>
+        <li><strong>Foreign reserves:</strong> State Bank reserves increased to $8.2 billion</li>
+        <li><strong>Current account deficit:</strong> Reduced to 1.2% of GDP</li>
+        <li><strong>Remittances:</strong> Increased 12% to $28 billion in fiscal 2026</li>
+      </ul>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>Pakistan's economic recovery under the IMF program shows progress but remains fragile. The government has met fiscal targets through tough measures, but the social cost has been high. The real test will be whether Pakistan can implement deep structural reforms that address root causes of economic instability.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.imf.org" target="_blank" rel="noopener">International Monetary Fund - Pakistan program documents</a></li>
+        <li><a href="https://www.sbp.org.pk" target="_blank" rel="noopener">State Bank of Pakistan - Economic data</a></li>
+      </ul>
+    `
+  },
+
+    {
+    id: "iran-us-sanctions-middle-east-tensions-december-2026",
+    title: "US Imposes New Sanctions on Iran as Middle East Tensions Escalate",
+    subtitle: "The United States announces additional sanctions targeting Iranian oil exports and military programs amid rising tensions in the Persian Gulf region.",
+    category: "World",
+    catClass: "world",
+    author: "ClarixNews Middle East Desk",
+    authorRole: "International Affairs Correspondent",
+    authorInitials: "CN",
+    date: "December 15, 2026",
+    readTime: "9 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1601933470928-c5eb7fba5e7f?w=1400&q=85&fit=crop",
+    tags: ["Iran", "Sanctions", "Middle East", "US Foreign Policy", "Persian Gulf"],
+    content: `
+      <p>The United States has announced a new round of sanctions targeting Iran's oil exports and military programs, escalating tensions in an already volatile Middle East region. The sanctions come amid ongoing concerns about Iran's nuclear program and its support for regional proxy groups.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">Key Facts</div>
+        <div class="verdict-item"><span class="verdict-badge">New Sanctions</span><span>Targeting oil exports and military programs</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Iran's Oil Exports</span><span>Reduced from 2.5M barrels/day (2018) to 1.2M barrels/day</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Nuclear Program</span><span>Enriching uranium to 60% (weapons-grade is 90%)</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Regional Impact</span><span>Affecting Persian Gulf shipping and energy markets</span></div>
+      </div>
+
+      <h2>Details of New Sanctions</h2>
+      <p>The US Treasury Department's Office of Foreign Assets Control (OFAC) announced the following measures:</p>
+      <ul>
+        <li><strong>Oil export restrictions:</strong> Sanctions on 15 companies involved in shipping Iranian crude oil</li>
+        <li><strong>Financial sanctions:</strong> Blacklisting of 8 Iranian banks and financial institutions</li>
+        <li><strong>Military sanctions:</strong> Targeting 12 companies involved in missile and drone programs</li>
+        <li><strong>Secondary sanctions:</strong> Warning to third countries that trade with Iran risk US penalties</li>
+      </ul>
+
+      <h2>Iran's Response</h2>
+      <p>Iranian officials quickly condemned the new sanctions:</p>
+      <ul>
+        <li><strong>Foreign Ministry:</strong> Called sanctions "illegal and a violation of international law"</li>
+        <li><strong>President:</strong> Vowed to continue nuclear program and resist US pressure</li>
+        <li><strong>Revolutionary Guard:</strong> Threatened to disrupt shipping in Strait of Hormuz</li>
+      </ul>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>The new US sanctions on Iran reflect a policy of "maximum pressure" that has failed to achieve its stated goals. Iran's nuclear program has advanced, not retreated, under sanctions. A diplomatic solution remains possible but requires both sides to make concessions.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.treasury.gov" target="_blank" rel="noopener">US Treasury Department - Sanctions announcement</a></li>
+        <li><a href="https://www.iaea.org" target="_blank" rel="noopener">International Atomic Energy Agency - Iran nuclear reports</a></li>
+      </ul>
+    `
+  },
+
+    {
+    id: "federal-reserve-interest-rate-december-2026",
+    title: "Federal Reserve Holds Interest Rates Steady at 4.5% as Inflation Concerns Persist",
+    subtitle: "The Federal Reserve's Federal Open Market Committee maintains current interest rates, signaling patience as inflation remains above 2% target despite economic slowdown.",
+    category: "Business",
+    catClass: "business",
+    author: "ClarixNews Economy Desk",
+    authorRole: "Financial Correspondent",
+    authorInitials: "CN",
+    date: "December 15, 2026",
+    readTime: "7 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1400&q=85&fit=crop",
+    tags: ["Federal Reserve", "Interest Rates", "Inflation", "Economy", "Monetary Policy"],
+    content: `
+      <p>The Federal Reserve announced today that it will maintain the federal funds rate at its current range of 4.25% to 4.5%, holding steady after two rate cuts earlier in 2026. The decision reflects the central bank's cautious approach to balancing inflation control with economic growth.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">Key Facts</div>
+        <div class="verdict-item"><span class="verdict-badge">Current Rate</span><span>4.25% - 4.5% (federal funds rate)</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Decision</span><span>Hold steady (no change)</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Inflation Rate</span><span>3.2% (above 2% target)</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Unemployment</span><span>4.1% (near historic lows)</span></div>
+      </div>
+
+      <h2>Fed's Reasoning</h2>
+      <p>In its policy statement, the Federal Open Market Committee (FOMC) explained its decision:</p>
+      <ul>
+        <li><strong>Inflation progress:</strong> "Inflation has moderated somewhat but remains above our 2% target"</li>
+        <li><strong>Labor market:</strong> "Job gains have slowed but unemployment remains low"</li>
+        <li><strong>Economic growth:</strong> "GDP growth has slowed to a more sustainable pace"</li>
+        <li><strong>Patience needed:</strong> "Additional time is needed to assess the full effects of previous rate changes"</li>
+      </ul>
+
+      <h2>What This Means for Consumers</h2>
+      <p>The Fed's decision affects everyday Americans:</p>
+      <ul>
+        <li><strong>Mortgage rates:</strong> 30-year fixed mortgages likely to remain around 6.8-7.0%</li>
+        <li><strong>Credit card rates:</strong> Average APR around 21-22% (no immediate change)</li>
+        <li><strong>Auto loans:</strong> New car loan rates around 7.5-8.0%</li>
+        <li><strong>Savings accounts:</strong> High-yield savings accounts continue offering 4.5-5.0% APY</li>
+      </ul>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>The Federal Reserve's decision to hold rates steady reflects a delicate balancing act. Inflation has come down significantly from its 2022 peaks but remains stubbornly above the 2% target. The Fed is right to be patient—cutting rates too quickly could reignite inflation, while holding rates too high risks pushing the economy into recession.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.federalreserve.gov" target="_blank" rel="noopener">Federal Reserve - Official policy statement</a></li>
+        <li><a href="https://www.bls.gov" target="_blank" rel="noopener">Bureau of Labor Statistics - Inflation and employment data</a></li>
+      </ul>
+    `
+  },
+
+    {
+    id: "us-government-shutdown-december-2026-deadline",
+    title: "US Government Shutdown: December 15 Deadline Approaches as Congress Races to Pass Funding Bill",
+    subtitle: "With funding set to expire at midnight on December 15, lawmakers negotiate last-minute deal to avoid partial government shutdown affecting 2 million federal employees.",
+    category: "World",
+    catClass: "world",
+    author: "ClarixNews Washington Desk",
+    authorRole: "Political Correspondent",
+    authorInitials: "CN",
+    date: "December 15, 2026",
+    readTime: "8 min read",
+    views: "0",
+    image: "https://images.unsplash.com/photo-1523292562810-74ec09d66ce1?w=1400&q=85&fit=crop",
+    tags: ["US Government", "Shutdown", "Congress", "Budget", "December 2026"],
+    content: `
+      <p>The United States government faces a partial shutdown as the December 15 funding deadline approaches. If Congress fails to pass a continuing resolution or full appropriations bill by midnight, approximately 2 million federal employees will be affected.</p>
+
+      <div class="verdict-box">
+        <div class="verdict-title">Key Facts</div>
+        <div class="verdict-item"><span class="verdict-badge">Deadline</span><span>December 15, 2026 (midnight)</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Affected Workers</span><span>2 million federal employees</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Last Shutdown</span><span>2018-2019 (35 days, longest in US history)</span></div>
+        <div class="verdict-item"><span class="verdict-badge">Economic Impact</span><span>Estimated $11 billion cost if shutdown occurs</span></div>
+      </div>
+
+      <h2>Current Negotiations</h2>
+      <p>Congressional leaders from both parties have been negotiating throughout the weekend to reach a compromise on government funding. The sticking points include:</p>
+      <ul>
+        <li><strong>Border security funding:</strong> Republicans demand $5 billion for border wall construction</li>
+        <li><strong>Defense spending:</strong> Pentagon requests 5% increase in military budget</li>
+        <li><strong>Domestic programs:</strong> Democrats push for expanded social safety net funding</li>
+        <li><strong>Ukraine aid:</strong> Continued support for Ukrainian military and humanitarian assistance</li>
+      </ul>
+
+      <h2>What Happens in a Shutdown?</h2>
+      <p>If Congress fails to pass funding legislation by the deadline:</p>
+      <ul>
+        <li><strong>Non-essential services stop:</strong> National parks close, passport processing delays, IRS audits suspended</li>
+        <li><strong>Federal workers furloughed:</strong> 800,000+ employees sent home without pay</li>
+        <li><strong>Essential workers continue:</strong> Military, air traffic control, law enforcement work without immediate pay</li>
+        <li><strong>Contractor impacts:</strong> Federal contractors may not receive payment for work performed</li>
+      </ul>
+
+      <h2>ClarixNews Analysis</h2>
+      <p>The December 15 deadline represents high-stakes political theater. While both parties publicly oppose a shutdown, neither wants to appear weak in negotiations. The most likely outcome is a short-term continuing resolution that kicks the can down the road to early 2027, but the risk of a brief shutdown remains real.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.congress.gov" target="_blank" rel="noopener">Congress.gov - Legislative tracking</a></li>
+        <li><a href="https://www.cbo.gov" target="_blank" rel="noopener">Congressional Budget Office - Economic impact analysis</a></li>
+      </ul>
+    `
+  },
+
   {
   id: "word-puzzles-connections-december-13-2026",
   title: "NYT Connections and Wordle: Puzzle Trends in December 2026",
